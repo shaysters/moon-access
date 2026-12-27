@@ -1596,5 +1596,5 @@ Jordan, a friend who created much of Freebird's pixel art, from To the Moon's li
 
 # Updates
 Announce updates = Annoncer les mises à jour
-When a newer version of the mod is out, you hear it on the main menu or once you can walk. The mod asks GitHub once at every start and sends nothing else. = Quand une version plus récente du mod est sortie, tu l'entends dans le menu principal ou dès que tu peux marcher. Le mod interroge GitHub une fois à chaque démarrage et n'envoie rien d'autre.
-Moon Access {0} is available. Run the installer again to update. = Moon Access {0} est disponible. Relance l'installateur pour mettre à jour.
+When a newer version of the mod is out, you hear it as soon as you open a game. The mod asks GitHub once at every start and sends nothing else. = Quand une version plus récente du mod est sortie, tu l'entends dès que tu ouvres un jeu. Le mod interroge GitHub une fois à chaque démarrage et n'envoie rien d'autre.
+Moon Access {0} is available. To update, run the installer you already have. = Moon Access {0} est disponible. Pour mettre à jour, lance l'installateur que tu as déjà.

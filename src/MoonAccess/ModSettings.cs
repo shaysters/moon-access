@@ -55,7 +55,7 @@ internal static class ModSettings
                 Help = K("The language of everything the mod itself says. The game's own texts stay in the language of the game.") },
         new() { Key = "keys", Name = K("Keyboard layout"), Value = 0, Choices = new[] { K("full"), K("compact") },
             Help = K("Compact is for keyboards without Page Up, Page Down, Home and End: <previous> and <next> choose the previous and next item, <first> and <last> the previous and next group. The full keys keep working.") },
-        new() { Key = "updates", Name = K("Announce updates"), Help = K("When a newer version of the mod is out, you hear it on the main menu or once you can walk. The mod asks GitHub once at every start and sends nothing else.") },
+        new() { Key = "updates", Name = K("Announce updates"), Help = K("When a newer version of the mod is out, you hear it as soon as you open a game. The mod asks GitHub once at every start and sends nothing else.") },
         new() { Key = "glossary", Name = K("Sound glossary"), IsGlossary = true, Help = K("Every sound of the mod and what it means. <Enter> opens it.") },
         new() { Key = "achievements", Name = K("Achievements"), IsList = true, Help = K("<Enter> opens the list.") },
     }.Where(i => i.Shown == null || i.Shown()).ToArray();

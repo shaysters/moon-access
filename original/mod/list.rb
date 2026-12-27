@@ -386,6 +386,7 @@ module MoonAccess
           other = Guide.other(chosen)
           other ? Guide.start(other) : Guide.toggle(Guide.on ? nil : chosen)
         when "f" then Walker.toggle(chosen)
+        when "o" then Settings.wall_tones
         end
       end
 

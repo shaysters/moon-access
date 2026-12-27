@@ -1600,5 +1600,5 @@ Jordan, a friend who created much of Freebird's pixel art, from To the Moon's li
 
 # Updates
 Announce updates = 업데이트 알림
-When a newer version of the mod is out, you hear it on the main menu or once you can walk. The mod asks GitHub once at every start and sends nothing else. = 모드의 새 버전이 나오면 메인 메뉴에서, 또는 걸을 수 있게 되면 바로 알려 줍니다. 모드는 시작할 때마다 GitHub에 한 번 확인하며 다른 것은 보내지 않습니다.
-Moon Access {0} is available. Run the installer again to update. = Moon Access {0} 버전이 나왔습니다. 업데이트하려면 설치 프로그램을 다시 실행하세요.
+When a newer version of the mod is out, you hear it as soon as you open a game. The mod asks GitHub once at every start and sends nothing else. = 모드의 새 버전이 나오면 게임을 열면 바로 알려 줍니다. 모드는 시작할 때마다 GitHub에 한 번 확인하며 다른 것은 보내지 않습니다.
+Moon Access {0} is available. To update, run the installer you already have. = Moon Access {0} 버전이 나왔습니다. 업데이트하려면 이미 가지고 있는 설치 프로그램을 실행하세요.

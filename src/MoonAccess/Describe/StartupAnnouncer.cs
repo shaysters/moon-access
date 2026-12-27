@@ -18,6 +18,9 @@ internal static class StartupAnnouncer
 {
     private static bool _loadingSaid;
 
+    /// <summary>The first line has been said.</summary>
+    internal static bool Said => _loadingSaid;
+
     /// <summary>Called by TickProbe whenever the active scene changes.</summary>
     internal static void OnSceneEntered(string scene)
     {

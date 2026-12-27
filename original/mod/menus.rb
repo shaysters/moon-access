@@ -23,7 +23,8 @@ module MoonAccess
         return if !fresh and @said == line
         @scene = place
         @said = line
-        Voice.say(fresh ? [heading(place), line].compact.join(" ") : line)
+        first = (fresh and ["title", "Scene_Title", "Scene_Language"].include?(place) and Voice.news?) # it opened by itself, over news of an update
+        Voice.say(fresh ? [heading(place), line].compact.join(" ") : line, !first)
       end
 
       # The screen's name and the line that is chosen, or nil when no menu is open.

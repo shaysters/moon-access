@@ -34,7 +34,7 @@ module MoonAccess
             ["compact", k("Keyboard layout"), [k("full"), k("compact")], 0, nil,
              k("Compact is for keyboards without Page Up, Page Down, Home and End: <previous> and <next> choose the previous and next item, <first> and <last> the previous and next group. The full keys keep working.")],
             ["updates", k("Announce updates"), OFF, 1, nil,
-             k("When a newer version of the mod is out, you hear it on the main menu or once you can walk. The mod asks GitHub once at every start and sends nothing else.")],
+             k("When a newer version of the mod is out, you hear it as soon as you open a game. The mod asks GitHub once at every start and sends nothing else.")],
             ["glossary", k("Sound glossary"), nil, 0, nil, k("Every sound of the mod and what it means. <Enter> opens it.")]]
     @values = {}
     @open = false
@@ -108,6 +108,13 @@ module MoonAccess
         return tn(Glossary.list.size, "{0} sound", "{0} sounds", Glossary.list.size) if words == nil
         return tf("{0} percent", name == "speed" ? 100 - n * 10 : n * 10) if !words.is_a?(Array)
         name == "language" && n > 0 ? words[n] : t(words[n])
+      end
+
+      # The O key.
+      def wall_tones
+        set("walltones", on?("walltones") ? 0 : 1)
+        save
+        Voice.say(on?("walltones") ? t("Wall tones on.") : t("Wall tones off."))
       end
 
       def set(name, number)

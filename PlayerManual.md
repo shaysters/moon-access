@@ -381,9 +381,10 @@ What is different there:
 
 ## Updates
 
-When a newer version of the mod is out, you hear it on the main menu, or in the
-Minisodes at the first quiet moment. Close the game, run the installer you already
-have and choose Update. To do this, the mod asks GitHub for the newest version
+When a newer version of the mod is out, you hear it as soon as you open a game. If
+something cuts it off, you hear it once more at the next quiet moment. Close the game,
+run the installer you already have and choose Update. The installer always gets the
+newest version by itself, so you never need to download it again. To do this, the mod asks GitHub for the newest version
 number once at each start, and sends nothing about you. "Announce updates" in the mod
 settings (M) switches it off.
 

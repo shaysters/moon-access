@@ -13,7 +13,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid    = "shaysters.moonaccess";
     public const string PluginName    = "MoonAccess";
-    public const string PluginVersion = "0.9.0";
+    public const string PluginVersion = "0.9.1";
 
     internal static ManualLogSource Log = null!;
 

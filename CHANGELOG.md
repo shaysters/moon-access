@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.1 (2026-12-27)
+
+- You now hear that a new version is out as soon as you open a game, not only on the main menu. If something cuts it off, you hear it once more at the next quiet moment.
+- The announcement now says to run the installer you already have. It gets the newest version by itself, so it never needs to be downloaded again.
+- In the 2011 games, Page Down and Page Up now move one item at a time. A real press moved two.
+- In the 2011 games, o now switches the wall tones on and off, as in the remaster. Until now it did nothing there.
+
 ## 0.9.0 (2026-12-26)
 
 The first public version, for the remaster and the original 2011 version of To the Moon and both Sigmund Minisodes.

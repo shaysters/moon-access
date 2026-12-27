@@ -6,8 +6,9 @@ using UnityEngine;
 namespace MoonAccess;
 
 /// <summary>
-/// Says once per start that a newer version of the mod is out (NewestVersion), at a quiet moment: on the main menu once it
-/// has been read, or, as the Minisodes start without one, once the player can walk. Setting "Announce updates".
+/// Says that a newer version of the mod is out (NewestVersion) as soon as the game opens, right after "Moon Access is
+/// running". When it was cut off there, or the network was slow and somebody is talking already, it is said at a quiet
+/// moment: on the main menu, or once the player can walk. Setting "Announce updates".
 /// </summary>
 internal static class Updates
 {
@@ -16,6 +17,7 @@ internal static class Updates
     private static volatile string? _error;
     private static string? _newer;
     private static bool _done;
+    private static bool _opened, _told;
     private static float _calmSince = -1f;
 
     internal static void Start()
@@ -42,13 +44,29 @@ internal static class Updates
             _newer = _latest;
         }
         var now = Time.realtimeSinceStartup;
-        bool calm = !ModSettings.Busy && !Describe.MenuNarrator.Showing && !Describe.DialogueNarrator.Showing && now > SpeechRouter.BusyUntil
+        bool free = !ModSettings.Busy && !Describe.MenuNarrator.Showing && !Describe.DialogueNarrator.Showing;
+        if (!_opened)
+        {
+            if (!Describe.StartupAnnouncer.Said && now < 10f) return; // "Moon Access is running" comes first
+            _opened = true;
+            if (free && !World.Dangers.Action) { Say(); return; }
+        }
+        bool calm = free && now > SpeechRouter.BusyUntil
             && (Patches.MainMenuReadyPatch.OnTitle || (World.MapWatcher.PlayerHasControl() && !World.Dangers.Action));
         if (!calm) { _calmSince = -1f; return; }
         if (_calmSince < 0f) _calmSince = now;
         if (now - _calmSince < Quiet) return;
+        Say();
+    }
+
+    private static void Say()
+    {
         _done = true;
-        if (ModSettings.Updates) SpeechRouter.News(F($"Moon Access {_newer} is available. Run the installer again to update."));
+        if (!ModSettings.Updates) return;
+        string text = F($"Moon Access {_newer} is available. To update, run the installer you already have.");
+        SpeechRouter.News(text);
+        if (!_told) SpeechRouter.Explains(text, () => _done = false, SpeechRouter.BusyUntil); // once more, no oftener
+        _told = true;
     }
 
     internal static bool Newer(string one, string than) => Version.TryParse(one, out var a) && Version.TryParse(than, out var b) && a > b;

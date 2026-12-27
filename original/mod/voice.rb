@@ -54,8 +54,8 @@ module MoonAccess
 
       # What was just spoken explains something once. Cut off before its end it was not heard, and the block is told,
       # so that it is explained the next time.
-      def explains(text, &not_heard)
-        @explain_until = clock + Lang.seconds(text)
+      def explains(text, till = nil, &not_heard)
+        @explain_until = till || clock + Lang.seconds(text) # till: it was queued
         @not_heard = not_heard
       end
 

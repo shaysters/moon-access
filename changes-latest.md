@@ -1,13 +1,12 @@
-The first public version of Moon Access. It makes To the Moon and both Sigmund Minisodes playable without sight, in the remaster and in the original 2011 version.
+You now hear about a new version as soon as you open a game.
 
-- Reads menus, conversations, choices and signs through your screen reader, and describes scenes, pictures and people.
-- Lists what is around you, guides you there step by step, or walks you there.
-- Every puzzle, enemy scene and minigame can be played by ear.
-- Speaks 14 languages, and has a compact layout for keyboards without Page Up and Page Down.
+- **At once:** all six games say so when they start, not only on the main menu. If something cuts it off, you hear it once more at the next quiet moment.
+- **Clearer:** the announcement now says to run the installer you already have. It gets the newest version by itself, so you never need to download it again.
+- **2011 games:** Page Down and Page Up move one item at a time; each press used to move two. And o now switches the wall tones on and off.
 
-**To install:** download **MoonAccessInstaller.exe** below and run it. It asks which version you want to play with the mod and which keyboard you have. When a newer version comes out, the mod tells you; then just run the installer you already have.
+**Already have Moon Access?** Run the installer you used the first time and choose **Update**.
 
-This version is new. It has mostly been tested by Claude in silent runs, only with the Steam versions, and not yet with a real controller. No native speaker has checked the translations. If something sounds wrong, please tell us.
+**New here?** Download **MoonAccessInstaller.exe** below and run it. It asks which version of To the Moon you want to play with the mod and which keyboard you have.
 
 - Join the Discord to chat, get help or report problems: <https://discord.gg/KNDXhztGGK>
 - Support shaysters on Patreon: <https://patreon.com/ShayMods626>

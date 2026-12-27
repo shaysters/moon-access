@@ -46,7 +46,7 @@ If you're new to the story, start with the main game. The Minisodes play after i
 
 ### Updating and uninstalling
 
-When a new version is out, the mod says so when you start a game. Close the game, run the installer you already have, and choose **Update**. It always gets the newest version by itself, so you don't need to download it again. Your saves and the mod's settings stay as they are.
+When a new version is out, the mod says so as soon as you open a game. Close the game, run the installer you already have, and choose **Update**. It always gets the newest version by itself, so you never need to download the installer again. Keep it somewhere you can find it. Your saves and the mod's settings stay as they are.
 
 To uninstall, run the installer and choose **Uninstall**. The 2011 games' own start files are put back as they were.
 

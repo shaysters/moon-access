@@ -1600,5 +1600,5 @@ Jordan, a friend who created much of Freebird's pixel art, from To the Moon's li
 
 # Updates
 Announce updates = 播报更新
-When a newer version of the mod is out, you hear it on the main menu or once you can walk. The mod asks GitHub once at every start and sends nothing else. = 模组有新版本时，您会在主菜单或可以走动时听到提示。模组每次启动时向GitHub查询一次，不发送其他任何内容。
-Moon Access {0} is available. Run the installer again to update. = Moon Access {0}已发布。要更新，请再次运行安装程序。
+When a newer version of the mod is out, you hear it as soon as you open a game. The mod asks GitHub once at every start and sends nothing else. = 模组有新版本时，您一打开游戏就会听到提示。模组每次启动时向GitHub查询一次，不发送其他任何内容。
+Moon Access {0} is available. To update, run the installer you already have. = Moon Access {0}已发布。要更新，请运行您已有的安装程序。

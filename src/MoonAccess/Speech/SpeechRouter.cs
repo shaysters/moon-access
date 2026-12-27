@@ -58,9 +58,9 @@ internal static class SpeechRouter
     /// What was just spoken explains something once. Cut off before its end, it was not heard, and the caller is told so,
     /// to explain it the next time ("Wait. An enemy crosses..." was cut off by "Go" with 6 seconds to go, 2026-12-25).
     /// </summary>
-    internal static void Explains(string text, System.Action notHeard)
+    internal static void Explains(string text, System.Action notHeard, float until = 0f)
     {
-        _explainUntil = UnityEngine.Time.realtimeSinceStartup + Seconds(text);
+        _explainUntil = until > 0f ? until : UnityEngine.Time.realtimeSinceStartup + Seconds(text); // until: it was queued
         _notHeard = notHeard;
     }
 

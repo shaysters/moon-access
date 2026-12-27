@@ -12,7 +12,7 @@ module MoonAccess
     # name => [SDL scancode, Windows virtual key]
     CODES = {"next" => [78, 0x22], "previous" => [75, 0x21], "next kind" => [77, 0x23], "previous kind" => [74, 0x24],
              "period" => [55, 0xBE], "comma" => [54, 0xBC], "right bracket" => [48, 0xDD], "left bracket" => [47, 0xDB],
-             "k" => [14, 0x4B], "c" => [6, 0x43], "n" => [17, 0x4E], "g" => [10, 0x47], "f" => [9, 0x46], "m" => [16, 0x4D]}
+             "k" => [14, 0x4B], "c" => [6, 0x43], "n" => [17, 0x4E], "g" => [10, 0x47], "f" => [9, 0x46], "m" => [16, 0x4D], "o" => [18, 0x4F]}
     # The same four keys for keyboards without Page Up, Page Down, Home and End. Both sets always work.
     SAME = {"period" => "next", "comma" => "previous", "right bracket" => "next kind", "left bracket" => "previous kind"}
     SCAN = {"comma" => 0x33, "period" => 0x34, "left bracket" => 0x1A, "right bracket" => 0x1B} # Windows' numbers for these places
@@ -22,6 +22,8 @@ module MoonAccess
     @codes = CODES
     @signs = {} # SDL scancode => what is on that key
     @down = {}
+    @up = {} # when each key was let go, in frames
+    @frame = 0
     @fake = []
 
     class << self
@@ -46,6 +48,7 @@ module MoonAccess
 
       # Asked once a frame; a game in the background hears no keys.
       def read
+        @frame += 1
         if defined?(MKXP)
           # Of all keys only in front: a game in the background gets none from SDL.
           @raw = MKXP.raw_key_states
@@ -121,6 +124,7 @@ module MoonAccess
         for name, codes in @codes
           now = held?(codes)
           new.push(SAME[name] || name) if now and !@down[name]
+          @up[name] = @frame if @down[name] and !now
           @down[name] = now
         end
         new + pad
@@ -142,13 +146,21 @@ module MoonAccess
       end
 
       # Page Up, Page Down and C are also buttons of the game (L, R and confirm). While they work for the mod,
-      # the game must not hear them; Enter and Space still confirm.
+      # the game must not hear them; Enter and Space still confirm. The game looks at the keyboard a moment before or
+      # after we do: it still has a key down that was just let go (each real press of Page Down was taken for one on
+      # the keyboard and one on a controller, and went two items on, 2026-12-26), or already has one we have not seen.
       def ours?(button)
         case button
-        when Input::C then @down["c"] and !ENTER.any? { |codes| held?(codes) }
-        when Input::L then @down["previous"]
-        when Input::R then @down["next"]
+        when Input::C then ours_now?("c") and !ENTER.any? { |codes| held?(codes) }
+        when Input::L then ours_now?("previous")
+        when Input::R then ours_now?("next")
         end
+      end
+
+      def ours_now?(name)
+        return true if @down[name] or @frame - (@up[name] || -9) < 4
+        @raw = MKXP.raw_key_states if defined?(MKXP)
+        held?(@codes[name])
       end
 
       # What the player calls the four keys, for spoken hints.

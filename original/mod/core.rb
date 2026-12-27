@@ -8,7 +8,7 @@
 # Nothing of the game is copied or changed on disk.
 
 module MoonAccess
-  VERSION = "0.9.0"
+  VERSION = "0.9.1"
   DIR = "moonaccess/"
   MARK = "moon_access" # a file that never exists. Not a symbol: RPG Maker XP's runtime crashes on one here.
 
