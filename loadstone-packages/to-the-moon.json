@@ -1,0 +1,24 @@
+{
+  "manifestVersion": 1,
+  "kind": "game",
+  "id": "to-the-moon",
+  "name": "To the Moon",
+  "detect": {
+    "steam": {
+      "appId": 206440,
+      "dirName": "To the Moon"
+    },
+    "markers": [
+      "To the Moon (SerenityForge)/To the Moon.exe",
+      "To the Moon/To the Moon.exe",
+      "To the Moon.exe",
+      "To the Moon - Sigmund Minisode 1.exe",
+      "To the Moon - Sigmund Minisode 2.exe",
+      "Siggy - Holiday Special.exe",
+      "SigCorp Minisode 2.exe"
+    ]
+  },
+  "userData": {
+    "windows": "${localLow}/Serenity Forge/To the Moon"
+  }
+}

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- WinExe: no console window appears when a game starts it. -->
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>MoonAccessVoice</AssemblyName>
+    <RootNamespace>MoonAccessVoice</RootNamespace>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\MoonAccess\NewestVersion.cs" Link="NewestVersion.cs" />
+    <None Include="..\..\src\MoonAccess\lib\prism\prism.dll" Link="prism.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

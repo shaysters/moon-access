@@ -1,0 +1,47 @@
+# Made by original/tools/cues.py from the cue lines of the remaster. Do not edit by hand.
+oldcue 53 12/0 26 Dr. Watts walks in from the hall below.
+oldcue 53 12/0 36 Everyone turns to look at him.
+oldcue 54 12/0 9 Later, the long table is covered in plates of food. The guests stand around it, and Dr. Watts and the children wander across the room.
+oldcue 55 12/0 10 Later still, the guests gather in the lower part of the room, near the gifts.
+oldcue 29 12/0 19 Snow falls on the Sigmund building, a large office block. Red splats mark its walls.
+oldcue 29 12/1 19 Snow falls on the Sigmund building, a large office block. Red splats mark its walls.
+oldcue 29 12/0 24 The view rises to an upstairs window. Behind the glass stand a man and a woman in white coats.
+oldcue 29 12/1 37 The view rises to an upstairs window. Behind the glass stand a man and a woman in white coats.
+oldcue 29 12/0 45 A tomato flies up and splats on the window, right in front of the man.
+oldcue 29 12/1 58 A tomato flies up and splats on the window, right in front of the man.
+oldcue 29 12/0 91 A wiper sweeps across the glass.
+oldcue 29 12/1 104 A wiper sweeps across the glass.
+oldcue 29 12/0 115 Three more tomatoes hit the window.
+oldcue 29 12/1 128 Three more tomatoes hit the window.
+oldcue 33 18/0 663 Dr. Taima and Dr. Willis McMillan walk out, and the door closes behind them.
+oldcue 33 2/0 15 Dr. Rosalene leaves, and the door closes behind her.
+oldcue 33 2/0 32 Dr. Watts stands up and walks over to the sofa, where a phone is lying.
+oldcue 33 2/0 80 He makes a call.
+oldcue 19 1/3 34 Dr. Watts walks down the hallway to his office.
+oldcue 20 4/1 32 Dr. Watts comes into his office.
+oldcue 20 4/1 44 He shuts the door, then walks over to his desk and looks around.
+oldcue 20 4/1 92 He pushes a small cabinet aside. In the gap behind it stands a large black case.
+oldcue 20 4/1 116 He opens the case.
+oldcue 20 4/1 123 He lifts a helmet out of it and looks down at it.
+oldcue 28 12/0 14 Outside, the Sigmund building stands in the falling snow. One window is lit.
+oldcue 28 12/0 41 On the road in front, a black car drives up and stops.
+oldcue 28 12/0 254 In front of the stopped car, a woman stands in the road with her back to the view. She has long black hair and a white coat, just like Dr. Rosalene. She turns towards the car.
+oldcue 28 12/0 276 The picture flickers. For a moment, the woman's face has no eyes.
+oldcue 28 12/0 291 The picture flickers again, and the road is empty.
+oldcue 28 12/0 383 The car drives off to the left.
+oldcue 20 4/2 26 In Dr. Watts's office, a see-through screen hovers in the air behind the desk, and the helmet lies on the desk.
+oldcue 20 4/2 54 Dr. Watts walks around the desk and sits down.
+oldcue 20 4/2 129 He puts on the helmet. The outline of a person appears on the screen.
+oldcue 20 4/2 196 The room grows brighter, then the light flickers.
+oldcue 20 4/2 214 The lights go out. Only a dim glow is left in the room.
+oldcue 20 2/8 26 Dr. Watts turns back into the room, and the picture goes black.
+oldcue 20 2/8 79 The screen and the helmet are gone. Dr. Watts pushes the small cabinet back in front of the black case.
+oldcue 20 2/8 83 He goes out and shuts the door.
+oldcue 41 31/1 104 Dr. Watts looks around, walks over to the left and picks up a broom.
+oldcue 31 20/0 240 Dr. Winters and Lily walk off through the doorway on the right. Dr. Watts takes a few steps after them and stops.
+oldcue 31 20/0 273 He turns round and walks into the elevator.
+oldcue 31 20/0 296 The elevator doors close.
+oldcue 50 12/0 35 In the party lounge, Dr. Rosalene sits on a chair with a green cloth in her hands. She puts it away and looks around.
+oldcue 48 12/0 303 Dr. Rosalene goes inside, and the glass doors close.
+oldcue 48 12/0 328 Dr. Watts takes a step to the right and stands still on the snowy path.
+oldcue 48 12/0 351 The glass doors open again.

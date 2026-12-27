@@ -1,0 +1,95 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <OutputType>Library</OutputType>
+    <AssemblyName>MoonAccess</AssemblyName>
+    <RootNamespace>MoonAccess</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <Optimize Condition="'$(Configuration)' == 'Release'">true</Optimize>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+
+    <!--
+      Phase 1: minimal BepInEx plugin that loads, logs its presence, and
+      runs a single Harmony probe on SceneManager.LoadScene to confirm
+      the patch pipeline works. No accessibility features yet.
+
+      References resolve directly against the local game install rather
+      than NuGet, because BepInEx 5 and Unity engine modules are not
+      published as matching NuGet packages.
+    -->
+
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\To the Moon\To the Moon (SerenityForge)</GameDir>
+    <PluginsDir>$(GameDir)\BepInEx\plugins</PluginsDir>
+    <BepInExCore>$(GameDir)\BepInEx\core</BepInExCore>
+    <ManagedDir>$(GameDir)\To the Moon_Data\Managed</ManagedDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx">                    <HintPath>$(BepInExCore)\BepInEx.dll</HintPath>                <Private>false</Private> </Reference>
+    <Reference Include="0Harmony">                   <HintPath>$(BepInExCore)\0Harmony.dll</HintPath>               <Private>false</Private> </Reference>
+
+    <Reference Include="UnityEngine">                <HintPath>$(ManagedDir)\UnityEngine.dll</HintPath>             <Private>false</Private> </Reference>
+    <Reference Include="UnityEngine.CoreModule">     <HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath>  <Private>false</Private> </Reference>
+    <Reference Include="UnityEngine.AudioModule">    <HintPath>$(ManagedDir)\UnityEngine.AudioModule.dll</HintPath> <Private>false</Private> </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">    <HintPath>$(ManagedDir)\UnityEngine.ImageConversionModule.dll</HintPath> <Private>false</Private> </Reference>
+    <!-- UnityEngine.UI hosts EventSystems namespace + UI.Text/Image/Button. -->
+    <Reference Include="UnityEngine.UIModule">       <HintPath>$(ManagedDir)\UnityEngine.UIModule.dll</HintPath>   <Private>false</Private> </Reference>
+    <Reference Include="UnityEngine.UI">             <HintPath>$(ManagedDir)\UnityEngine.UI.dll</HintPath>          <Private>false</Private> </Reference>
+
+    <Reference Include="Unity.TextMeshPro">          <HintPath>$(ManagedDir)\Unity.TextMeshPro.dll</HintPath>       <Private>false</Private> </Reference>
+    <Reference Include="Unity.InputSystem">          <HintPath>$(ManagedDir)\Unity.InputSystem.dll</HintPath>       <Private>false</Private> </Reference>
+    <Reference Include="com.rlabrecque.steamworks.net"> <HintPath>$(ManagedDir)\com.rlabrecque.steamworks.net.dll</HintPath> <Private>false</Private> </Reference>
+    <Reference Include="Assembly-CSharp">            <HintPath>$(ManagedDir)\Assembly-CSharp.dll</HintPath>         <Private>false</Private> </Reference>
+
+  </ItemGroup>
+
+  <!-- The test tools are kept out of the release (scripts/package.sh builds with DevTools=false) and out of the public repo.
+       Smoke=true keeps only the test mode's silence, to try that very build without a sound. -->
+  <PropertyGroup>
+    <DevTools Condition="'$(DevTools)' == '' and Exists('TestDriver.cs')">true</DevTools>
+    <DefineConstants Condition="'$(Smoke)' == 'true'">$(DefineConstants);SMOKE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="NoTests.cs" Condition="'$(DevTools)' == 'true'" />
+    <Compile Remove="World\*Test.cs;World\Touched.cs;World\MapSweep.cs;World\MapDump.cs;World\SceneLog.cs;World\MapShot.cs;TestDriver.cs;VirtualInput.cs;Speech\CutCheck.cs;Probes\VisualProbe.cs" Condition="'$(DevTools)' != 'true'" />
+    <Compile Remove="TestMode.cs" Condition="'$(DevTools)' != 'true' and '$(Smoke)' != 'true'" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Names\*.txt" />
+    <EmbeddedResource Include="Lang\*.txt" />
+  </ItemGroup>
+
+  <!--
+    Deploy to every SerenityForge game on this PC that has BepInEx:
+    the main game and both Minisodes. One MoonAccess.dll serves all
+    three; patches bind to game types by name at run time.
+    prism.dll (Prism v0.18.4, lib/prism/SOURCE.txt) sits next to it and
+    is loaded by full path in PrismSpeech.Init.
+    Old Tolk / NVDA bridge files from v0.19 and earlier are removed.
+  -->
+  <PropertyGroup>
+    <SteamTtmDir>$([System.IO.Path]::GetDirectoryName('$(GameDir)'))</SteamTtmDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <DeployGame Include="$(GameDir)" />
+    <DeployGame Include="$(SteamTtmDir)\Minisode_1 (SerenityForge)" />
+    <DeployGame Include="$(SteamTtmDir)\Minisode_2 (SerenityForge)" />
+  </ItemGroup>
+
+  <Target Name="DeployToPlugins" AfterTargets="Build" Condition="'$(SkipDeploy)' != 'true'">
+    <ItemGroup>
+      <DeployPluginDir Include="@(DeployGame->'%(FullPath)\BepInEx\plugins')"
+                       Condition="Exists('%(FullPath)\BepInEx\core\BepInEx.dll')" />
+      <OldSpeechFile Include="%(DeployPluginDir.Identity)\Tolk.dll;%(DeployPluginDir.Identity)\TolkDotNet.dll;%(DeployPluginDir.Identity)\SAAPI64.dll;%(DeployPluginDir.Identity)\nvdaControllerClient64.dll" />
+    </ItemGroup>
+    <Message Importance="high" Text="Deploying $(AssemblyName).dll to %(DeployPluginDir.Identity)" />
+    <MakeDir Directories="@(DeployPluginDir)" />
+    <Copy SourceFiles="$(TargetPath);lib\prism\prism.dll" DestinationFolder="%(DeployPluginDir.Identity)" OverwriteReadOnlyFiles="true" />
+    <Copy SourceFiles="$(TargetDir)$(AssemblyName).pdb" DestinationFolder="%(DeployPluginDir.Identity)"
+          OverwriteReadOnlyFiles="true" Condition="Exists('$(TargetDir)$(AssemblyName).pdb')" />
+    <Delete Files="@(OldSpeechFile)" ContinueOnError="true" />
+  </Target>
+</Project>

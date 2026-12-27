@@ -1,0 +1,13 @@
+# Pictures only the 2011 games have. Same form as pictures.txt; written from the pictures themselves.
+EC 5 Engine = Game engine: Enterbrain, RPG Maker XP.
+EC 12 - download music = Download this minisode's bonus tracks for free.
+EC 13 esc to exit = Press <Escape> to exit.
+cred 4 B = Game engine: Degica, Enterbrain.
+space_broom 1 = Press <Space> to swing the broom.
+space_broom 2 =
+space_broom 1 - Copy = Press <Space>.
+space_broom 2 - Copy =
+Horizontal_Fade =
+Horizontal_Fade_White =
+MG PvZ Overlay Instr =
+Cred 6 Jordan = Jordan, a friend who created much of Freebird's pixel art, from To the Moon's lighthouse, Anya, to Neil and Eva's co-workers in this minisode, is in hospital and having chemotherapy. If you've enjoyed his work, please consider sending a donation to his family to help. Two email addresses are shown: his mom's, for donations by PayPal, and one for sending him supportive words.

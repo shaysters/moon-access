@@ -1,0 +1,1025 @@
+{
+  "manifestVersion": 1,
+  "id": "moon-access",
+  "name": "Moon Access",
+  "description": "Makes To the Moon and both Sigmund Minisodes playable without sight, in the remaster and in the original 2011 version. Reads menus, conversations and signs through your screen reader, describes scenes, pictures and people, lists what is around you, guides you to it step by step or walks you there, and gives every puzzle, enemy scene and minigame a way to be played by ear. Speaks 14 languages.",
+  "authors": [
+    "Shaysters",
+    "Claude"
+  ],
+  "game": "to-the-moon",
+  "platforms": [
+    "windows"
+  ],
+  "distributions": {
+    "steam": "supported",
+    "gog": "untested",
+    "epic": "untested",
+    "gamepass": "untested",
+    "itch": "untested",
+    "standalone": "untested"
+  },
+  "channels": {
+    "stable": {
+      "source": "release"
+    }
+  },
+  "options": [
+    {
+      "id": "mods",
+      "label": "Which games do you want to play with the mod?",
+      "default": "both",
+      "choices": [
+        {
+          "value": "both",
+          "label": "Both: every version found in this folder"
+        },
+        {
+          "value": "remaster",
+          "label": "Only the remaster and its two Minisodes"
+        },
+        {
+          "value": "2011",
+          "label": "Only the original 2011 version and its two Minisodes"
+        }
+      ]
+    },
+    {
+      "id": "keys",
+      "label": "Which keyboard do you have? You can change this later in the mod's settings in the game (press m).",
+      "default": "full",
+      "choices": [
+        {
+          "value": "full",
+          "label": "Full keyboard: Page Up, Page Down, Home and End go through what is around you"
+        },
+        {
+          "value": "compact",
+          "label": "Compact keyboard: comma, period and the square brackets do it, for keyboards without those keys"
+        }
+      ]
+    }
+  ],
+  "preserve": [
+    "${gameDir}/To the Moon/mkxp.conf",
+    "${gameDir}/mkxp.conf",
+    {
+      "path": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/*.ini",
+      "when": {
+        "fileExists": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/RGSS104E.dll"
+      }
+    },
+    {
+      "path": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/*.ini",
+      "when": {
+        "fileExists": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/RGSS104E.dll"
+      }
+    },
+    {
+      "path": "${gameDir}/*.ini",
+      "when": {
+        "fileExists": "${gameDir}/RGSS104E.dll"
+      }
+    }
+  ],
+  "install": [
+    {
+      "step": "extract-archive",
+      "when": {
+        "fileExists": "${gameDir}/To the Moon (SerenityForge)/UnityPlayer.dll",
+        "option": {
+          "mods": [
+            "both",
+            "remaster"
+          ]
+        }
+      },
+      "routes": [
+        {
+          "from": "remaster/BepInEx/core/**",
+          "to": "${gameDir}/To the Moon (SerenityForge)/BepInEx/core",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/To the Moon (SerenityForge)/BepInEx/core/BepInEx.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/winhttp.dll",
+          "to": "${gameDir}/To the Moon (SerenityForge)/winhttp.dll",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/To the Moon (SerenityForge)/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/doorstop_config.ini",
+          "to": "${gameDir}/To the Moon (SerenityForge)/doorstop_config.ini",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/To the Moon (SerenityForge)/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/.doorstop_version",
+          "to": "${gameDir}/To the Moon (SerenityForge)/.doorstop_version",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/To the Moon (SerenityForge)/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/BepInEx/plugins/**",
+          "to": "${gameDir}/To the Moon (SerenityForge)/BepInEx/plugins"
+        },
+        {
+          "from": "licenses/**",
+          "to": "${gameDir}/To the Moon (SerenityForge)/BepInEx/plugins/MoonAccess-licenses"
+        },
+        {
+          "from": "keys/full.txt",
+          "to": "${gameDir}/To the Moon (SerenityForge)/BepInEx/plugins/MoonAccess.installer.txt",
+          "when": {
+            "option": {
+              "keys": "full"
+            }
+          }
+        },
+        {
+          "from": "keys/compact.txt",
+          "to": "${gameDir}/To the Moon (SerenityForge)/BepInEx/plugins/MoonAccess.installer.txt",
+          "when": {
+            "option": {
+              "keys": "compact"
+            }
+          }
+        },
+        {
+          "from": "MoonAccess-README.md",
+          "to": "${gameDir}/MoonAccess-README.md"
+        },
+        {
+          "from": "MoonAccess-MANUAL.md",
+          "to": "${gameDir}/MoonAccess-MANUAL.md"
+        },
+        {
+          "from": "MoonAccess-CHANGELOG.md",
+          "to": "${gameDir}/MoonAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "extract-archive",
+      "when": {
+        "fileExists": "${gameDir}/Minisode_1 (SerenityForge)/UnityPlayer.dll",
+        "option": {
+          "mods": [
+            "both",
+            "remaster"
+          ]
+        }
+      },
+      "routes": [
+        {
+          "from": "remaster/BepInEx/core/**",
+          "to": "${gameDir}/Minisode_1 (SerenityForge)/BepInEx/core",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/Minisode_1 (SerenityForge)/BepInEx/core/BepInEx.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/winhttp.dll",
+          "to": "${gameDir}/Minisode_1 (SerenityForge)/winhttp.dll",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/Minisode_1 (SerenityForge)/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/doorstop_config.ini",
+          "to": "${gameDir}/Minisode_1 (SerenityForge)/doorstop_config.ini",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/Minisode_1 (SerenityForge)/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/.doorstop_version",
+          "to": "${gameDir}/Minisode_1 (SerenityForge)/.doorstop_version",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/Minisode_1 (SerenityForge)/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/BepInEx/plugins/**",
+          "to": "${gameDir}/Minisode_1 (SerenityForge)/BepInEx/plugins"
+        },
+        {
+          "from": "licenses/**",
+          "to": "${gameDir}/Minisode_1 (SerenityForge)/BepInEx/plugins/MoonAccess-licenses"
+        },
+        {
+          "from": "keys/full.txt",
+          "to": "${gameDir}/Minisode_1 (SerenityForge)/BepInEx/plugins/MoonAccess.installer.txt",
+          "when": {
+            "option": {
+              "keys": "full"
+            }
+          }
+        },
+        {
+          "from": "keys/compact.txt",
+          "to": "${gameDir}/Minisode_1 (SerenityForge)/BepInEx/plugins/MoonAccess.installer.txt",
+          "when": {
+            "option": {
+              "keys": "compact"
+            }
+          }
+        },
+        {
+          "from": "MoonAccess-README.md",
+          "to": "${gameDir}/MoonAccess-README.md"
+        },
+        {
+          "from": "MoonAccess-MANUAL.md",
+          "to": "${gameDir}/MoonAccess-MANUAL.md"
+        },
+        {
+          "from": "MoonAccess-CHANGELOG.md",
+          "to": "${gameDir}/MoonAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "extract-archive",
+      "when": {
+        "fileExists": "${gameDir}/Minisode_2 (SerenityForge)/UnityPlayer.dll",
+        "option": {
+          "mods": [
+            "both",
+            "remaster"
+          ]
+        }
+      },
+      "routes": [
+        {
+          "from": "remaster/BepInEx/core/**",
+          "to": "${gameDir}/Minisode_2 (SerenityForge)/BepInEx/core",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/Minisode_2 (SerenityForge)/BepInEx/core/BepInEx.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/winhttp.dll",
+          "to": "${gameDir}/Minisode_2 (SerenityForge)/winhttp.dll",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/Minisode_2 (SerenityForge)/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/doorstop_config.ini",
+          "to": "${gameDir}/Minisode_2 (SerenityForge)/doorstop_config.ini",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/Minisode_2 (SerenityForge)/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/.doorstop_version",
+          "to": "${gameDir}/Minisode_2 (SerenityForge)/.doorstop_version",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/Minisode_2 (SerenityForge)/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/BepInEx/plugins/**",
+          "to": "${gameDir}/Minisode_2 (SerenityForge)/BepInEx/plugins"
+        },
+        {
+          "from": "licenses/**",
+          "to": "${gameDir}/Minisode_2 (SerenityForge)/BepInEx/plugins/MoonAccess-licenses"
+        },
+        {
+          "from": "keys/full.txt",
+          "to": "${gameDir}/Minisode_2 (SerenityForge)/BepInEx/plugins/MoonAccess.installer.txt",
+          "when": {
+            "option": {
+              "keys": "full"
+            }
+          }
+        },
+        {
+          "from": "keys/compact.txt",
+          "to": "${gameDir}/Minisode_2 (SerenityForge)/BepInEx/plugins/MoonAccess.installer.txt",
+          "when": {
+            "option": {
+              "keys": "compact"
+            }
+          }
+        },
+        {
+          "from": "MoonAccess-README.md",
+          "to": "${gameDir}/MoonAccess-README.md"
+        },
+        {
+          "from": "MoonAccess-MANUAL.md",
+          "to": "${gameDir}/MoonAccess-MANUAL.md"
+        },
+        {
+          "from": "MoonAccess-CHANGELOG.md",
+          "to": "${gameDir}/MoonAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "extract-archive",
+      "when": {
+        "fileExists": "${gameDir}/UnityPlayer.dll",
+        "option": {
+          "mods": [
+            "both",
+            "remaster"
+          ]
+        }
+      },
+      "routes": [
+        {
+          "from": "remaster/BepInEx/core/**",
+          "to": "${gameDir}/BepInEx/core",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/BepInEx/core/BepInEx.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/winhttp.dll",
+          "to": "${gameDir}/winhttp.dll",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/doorstop_config.ini",
+          "to": "${gameDir}/doorstop_config.ini",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/.doorstop_version",
+          "to": "${gameDir}/.doorstop_version",
+          "when": {
+            "not": {
+              "fileExists": "${gameDir}/winhttp.dll"
+            }
+          }
+        },
+        {
+          "from": "remaster/BepInEx/plugins/**",
+          "to": "${gameDir}/BepInEx/plugins"
+        },
+        {
+          "from": "licenses/**",
+          "to": "${gameDir}/BepInEx/plugins/MoonAccess-licenses"
+        },
+        {
+          "from": "keys/full.txt",
+          "to": "${gameDir}/BepInEx/plugins/MoonAccess.installer.txt",
+          "when": {
+            "option": {
+              "keys": "full"
+            }
+          }
+        },
+        {
+          "from": "keys/compact.txt",
+          "to": "${gameDir}/BepInEx/plugins/MoonAccess.installer.txt",
+          "when": {
+            "option": {
+              "keys": "compact"
+            }
+          }
+        },
+        {
+          "from": "MoonAccess-README.md",
+          "to": "${gameDir}/MoonAccess-README.md"
+        },
+        {
+          "from": "MoonAccess-MANUAL.md",
+          "to": "${gameDir}/MoonAccess-MANUAL.md"
+        },
+        {
+          "from": "MoonAccess-CHANGELOG.md",
+          "to": "${gameDir}/MoonAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "extract-archive",
+      "when": {
+        "fileExists": "${gameDir}/To the Moon/mkxp.conf",
+        "option": {
+          "mods": [
+            "both",
+            "2011"
+          ]
+        }
+      },
+      "routes": [
+        {
+          "from": "2011/moonaccess/**",
+          "to": "${gameDir}/To the Moon/moonaccess"
+        },
+        {
+          "from": "licenses/Prism/**",
+          "to": "${gameDir}/To the Moon/moonaccess/licenses/Prism"
+        },
+        {
+          "from": "keys/full.txt",
+          "to": "${gameDir}/To the Moon/moonaccess/installer.txt",
+          "when": {
+            "option": {
+              "keys": "full"
+            }
+          }
+        },
+        {
+          "from": "keys/compact.txt",
+          "to": "${gameDir}/To the Moon/moonaccess/installer.txt",
+          "when": {
+            "option": {
+              "keys": "compact"
+            }
+          }
+        },
+        {
+          "from": "MoonAccess-README.md",
+          "to": "${gameDir}/MoonAccess-README.md"
+        },
+        {
+          "from": "MoonAccess-MANUAL.md",
+          "to": "${gameDir}/MoonAccess-MANUAL.md"
+        },
+        {
+          "from": "MoonAccess-CHANGELOG.md",
+          "to": "${gameDir}/MoonAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "edit-ini",
+      "when": {
+        "fileExists": "${gameDir}/To the Moon/mkxp.conf",
+        "option": {
+          "mods": [
+            "both",
+            "2011"
+          ]
+        }
+      },
+      "file": "${gameDir}/To the Moon/mkxp.conf",
+      "ops": [
+        {
+          "op": "set",
+          "key": "preloadScript",
+          "value": "moonaccess/boot.rb"
+        }
+      ]
+    },
+    {
+      "step": "extract-archive",
+      "when": {
+        "fileExists": "${gameDir}/mkxp.conf",
+        "option": {
+          "mods": [
+            "both",
+            "2011"
+          ]
+        }
+      },
+      "routes": [
+        {
+          "from": "2011/moonaccess/**",
+          "to": "${gameDir}/moonaccess"
+        },
+        {
+          "from": "licenses/Prism/**",
+          "to": "${gameDir}/moonaccess/licenses/Prism"
+        },
+        {
+          "from": "keys/full.txt",
+          "to": "${gameDir}/moonaccess/installer.txt",
+          "when": {
+            "option": {
+              "keys": "full"
+            }
+          }
+        },
+        {
+          "from": "keys/compact.txt",
+          "to": "${gameDir}/moonaccess/installer.txt",
+          "when": {
+            "option": {
+              "keys": "compact"
+            }
+          }
+        },
+        {
+          "from": "MoonAccess-README.md",
+          "to": "${gameDir}/MoonAccess-README.md"
+        },
+        {
+          "from": "MoonAccess-MANUAL.md",
+          "to": "${gameDir}/MoonAccess-MANUAL.md"
+        },
+        {
+          "from": "MoonAccess-CHANGELOG.md",
+          "to": "${gameDir}/MoonAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "edit-ini",
+      "when": {
+        "fileExists": "${gameDir}/mkxp.conf",
+        "option": {
+          "mods": [
+            "both",
+            "2011"
+          ]
+        }
+      },
+      "file": "${gameDir}/mkxp.conf",
+      "ops": [
+        {
+          "op": "set",
+          "key": "preloadScript",
+          "value": "moonaccess/boot.rb"
+        }
+      ]
+    },
+    {
+      "step": "extract-archive",
+      "when": {
+        "fileExists": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/RGSS104E.dll",
+        "option": {
+          "mods": [
+            "both",
+            "2011"
+          ]
+        }
+      },
+      "routes": [
+        {
+          "from": "2011/moonaccess/**",
+          "to": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess"
+        },
+        {
+          "from": "2011/MoonAccessStart.dll",
+          "to": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/MoonAccessStart.dll"
+        },
+        {
+          "from": "licenses/Prism/**",
+          "to": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/licenses/Prism"
+        },
+        {
+          "from": "keys/full.txt",
+          "to": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/installer.txt",
+          "when": {
+            "option": {
+              "keys": "full"
+            }
+          }
+        },
+        {
+          "from": "keys/compact.txt",
+          "to": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/installer.txt",
+          "when": {
+            "option": {
+              "keys": "compact"
+            }
+          }
+        },
+        {
+          "from": "MoonAccess-README.md",
+          "to": "${gameDir}/MoonAccess-README.md"
+        },
+        {
+          "from": "MoonAccess-MANUAL.md",
+          "to": "${gameDir}/MoonAccess-MANUAL.md"
+        },
+        {
+          "from": "MoonAccess-CHANGELOG.md",
+          "to": "${gameDir}/MoonAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "edit-ini",
+      "when": {
+        "fileExists": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/RGSS104E.dll",
+        "option": {
+          "mods": [
+            "both",
+            "2011"
+          ]
+        }
+      },
+      "file": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/*.ini",
+      "ops": [
+        {
+          "op": "set",
+          "section": "Game",
+          "key": "Library",
+          "value": "MoonAccessStart.dll"
+        }
+      ]
+    },
+    {
+      "step": "extract-archive",
+      "when": {
+        "fileExists": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/RGSS104E.dll",
+        "option": {
+          "mods": [
+            "both",
+            "2011"
+          ]
+        }
+      },
+      "routes": [
+        {
+          "from": "2011/moonaccess/**",
+          "to": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess"
+        },
+        {
+          "from": "2011/MoonAccessStart.dll",
+          "to": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/MoonAccessStart.dll"
+        },
+        {
+          "from": "licenses/Prism/**",
+          "to": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/licenses/Prism"
+        },
+        {
+          "from": "keys/full.txt",
+          "to": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/installer.txt",
+          "when": {
+            "option": {
+              "keys": "full"
+            }
+          }
+        },
+        {
+          "from": "keys/compact.txt",
+          "to": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/installer.txt",
+          "when": {
+            "option": {
+              "keys": "compact"
+            }
+          }
+        },
+        {
+          "from": "MoonAccess-README.md",
+          "to": "${gameDir}/MoonAccess-README.md"
+        },
+        {
+          "from": "MoonAccess-MANUAL.md",
+          "to": "${gameDir}/MoonAccess-MANUAL.md"
+        },
+        {
+          "from": "MoonAccess-CHANGELOG.md",
+          "to": "${gameDir}/MoonAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "edit-ini",
+      "when": {
+        "fileExists": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/RGSS104E.dll",
+        "option": {
+          "mods": [
+            "both",
+            "2011"
+          ]
+        }
+      },
+      "file": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/*.ini",
+      "ops": [
+        {
+          "op": "set",
+          "section": "Game",
+          "key": "Library",
+          "value": "MoonAccessStart.dll"
+        }
+      ]
+    },
+    {
+      "step": "extract-archive",
+      "when": {
+        "fileExists": "${gameDir}/RGSS104E.dll",
+        "option": {
+          "mods": [
+            "both",
+            "2011"
+          ]
+        }
+      },
+      "routes": [
+        {
+          "from": "2011/moonaccess/**",
+          "to": "${gameDir}/moonaccess"
+        },
+        {
+          "from": "2011/MoonAccessStart.dll",
+          "to": "${gameDir}/MoonAccessStart.dll"
+        },
+        {
+          "from": "licenses/Prism/**",
+          "to": "${gameDir}/moonaccess/licenses/Prism"
+        },
+        {
+          "from": "keys/full.txt",
+          "to": "${gameDir}/moonaccess/installer.txt",
+          "when": {
+            "option": {
+              "keys": "full"
+            }
+          }
+        },
+        {
+          "from": "keys/compact.txt",
+          "to": "${gameDir}/moonaccess/installer.txt",
+          "when": {
+            "option": {
+              "keys": "compact"
+            }
+          }
+        },
+        {
+          "from": "MoonAccess-README.md",
+          "to": "${gameDir}/MoonAccess-README.md"
+        },
+        {
+          "from": "MoonAccess-MANUAL.md",
+          "to": "${gameDir}/MoonAccess-MANUAL.md"
+        },
+        {
+          "from": "MoonAccess-CHANGELOG.md",
+          "to": "${gameDir}/MoonAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "edit-ini",
+      "when": {
+        "fileExists": "${gameDir}/RGSS104E.dll",
+        "option": {
+          "mods": [
+            "both",
+            "2011"
+          ]
+        }
+      },
+      "file": "${gameDir}/*.ini",
+      "ops": [
+        {
+          "op": "set",
+          "section": "Game",
+          "key": "Library",
+          "value": "MoonAccessStart.dll"
+        }
+      ]
+    },
+    {
+      "step": "expect",
+      "checks": [
+        {
+          "fileExists": "${gameDir}/MoonAccess-README.md",
+          "message": "None of the games you chose is in this folder. Choose the folder that has the game's own program in it, or, on Steam, the folder \"To the Moon\" with all the games in it."
+        }
+      ]
+    }
+  ],
+  "uninstall": [
+    {
+      "step": "edit-ini",
+      "when": {
+        "fileContains": {
+          "file": "${gameDir}/To the Moon/mkxp.conf",
+          "text": "moonaccess/boot.rb"
+        }
+      },
+      "file": "${gameDir}/To the Moon/mkxp.conf",
+      "ops": [
+        {
+          "op": "remove-key",
+          "key": "preloadScript"
+        }
+      ]
+    },
+    {
+      "step": "edit-ini",
+      "when": {
+        "fileContains": {
+          "file": "${gameDir}/mkxp.conf",
+          "text": "moonaccess/boot.rb"
+        }
+      },
+      "file": "${gameDir}/mkxp.conf",
+      "ops": [
+        {
+          "op": "remove-key",
+          "key": "preloadScript"
+        }
+      ]
+    },
+    {
+      "step": "edit-ini",
+      "when": {
+        "fileContains": {
+          "file": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/*.ini",
+          "text": "MoonAccessStart.dll"
+        }
+      },
+      "file": "${gameDir}/Minisode_1/Sigmund Holiday Special 1/*.ini",
+      "ops": [
+        {
+          "op": "set",
+          "section": "Game",
+          "key": "Library",
+          "value": "RGSS104E.dll"
+        }
+      ]
+    },
+    {
+      "step": "edit-ini",
+      "when": {
+        "fileContains": {
+          "file": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/*.ini",
+          "text": "MoonAccessStart.dll"
+        }
+      },
+      "file": "${gameDir}/Minisode_2/Sigmund Holiday Special 2/*.ini",
+      "ops": [
+        {
+          "op": "set",
+          "section": "Game",
+          "key": "Library",
+          "value": "RGSS104E.dll"
+        }
+      ]
+    },
+    {
+      "step": "edit-ini",
+      "when": {
+        "fileContains": {
+          "file": "${gameDir}/*.ini",
+          "text": "MoonAccessStart.dll"
+        }
+      },
+      "file": "${gameDir}/*.ini",
+      "ops": [
+        {
+          "op": "set",
+          "section": "Game",
+          "key": "Library",
+          "value": "RGSS104E.dll"
+        }
+      ]
+    },
+    {
+      "step": "delete-files",
+      "paths": [
+        "${gameDir}/To the Moon/moonaccess/log.txt",
+        "${gameDir}/To the Moon/moonaccess/error.txt",
+        "${gameDir}/To the Moon/moonaccess/keyboard.txt",
+        "${gameDir}/To the Moon/moonaccess/keyboard.txt.new",
+        "${gameDir}/To the Moon/moonaccess/update.txt",
+        "${gameDir}/To the Moon/moonaccess/update.txt.new",
+        "${gameDir}/To the Moon/moonaccess/voice/voice-error.txt",
+        "${gameDir}/moonaccess/log.txt",
+        "${gameDir}/moonaccess/error.txt",
+        "${gameDir}/moonaccess/keyboard.txt",
+        "${gameDir}/moonaccess/keyboard.txt.new",
+        "${gameDir}/moonaccess/update.txt",
+        "${gameDir}/moonaccess/update.txt.new",
+        "${gameDir}/moonaccess/voice/voice-error.txt",
+        "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/log.txt",
+        "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/error.txt",
+        "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/keyboard.txt",
+        "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/keyboard.txt.new",
+        "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/update.txt",
+        "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/update.txt.new",
+        "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/voice/voice-error.txt",
+        "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/log.txt",
+        "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/error.txt",
+        "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/keyboard.txt",
+        "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/keyboard.txt.new",
+        "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/update.txt",
+        "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/update.txt.new",
+        "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/voice/voice-error.txt"
+      ]
+    }
+  ],
+  "userData": [
+    "${gameDir}/To the Moon (SerenityForge)/BepInEx/config/MoonAccess.settings.txt",
+    "${gameDir}/Minisode_1 (SerenityForge)/BepInEx/config/MoonAccess.settings.txt",
+    "${gameDir}/Minisode_2 (SerenityForge)/BepInEx/config/MoonAccess.settings.txt",
+    "${gameDir}/BepInEx/config/MoonAccess.settings.txt",
+    "${gameDir}/To the Moon/moonaccess/settings.txt",
+    "${gameDir}/moonaccess/settings.txt",
+    "${gameDir}/Minisode_1/Sigmund Holiday Special 1/moonaccess/settings.txt",
+    "${gameDir}/Minisode_2/Sigmund Holiday Special 2/moonaccess/settings.txt"
+  ],
+  "launch": [
+    {
+      "step": "open-url",
+      "when": {
+        "distribution": "steam"
+      },
+      "url": "steam://rungameid/${steam.appId}"
+    },
+    {
+      "step": "run",
+      "when": {
+        "fileExists": "${gameDir}/To the Moon.exe",
+        "not": {
+          "distribution": "steam"
+        }
+      },
+      "program": "${gameDir}/To the Moon.exe",
+      "cwd": "${gameDir}"
+    },
+    {
+      "step": "run",
+      "when": {
+        "fileExists": "${gameDir}/To the Moon - Sigmund Minisode 1.exe",
+        "not": {
+          "distribution": "steam"
+        }
+      },
+      "program": "${gameDir}/To the Moon - Sigmund Minisode 1.exe",
+      "cwd": "${gameDir}"
+    },
+    {
+      "step": "run",
+      "when": {
+        "fileExists": "${gameDir}/To the Moon - Sigmund Minisode 2.exe",
+        "not": {
+          "distribution": "steam"
+        }
+      },
+      "program": "${gameDir}/To the Moon - Sigmund Minisode 2.exe",
+      "cwd": "${gameDir}"
+    },
+    {
+      "step": "run",
+      "when": {
+        "fileExists": "${gameDir}/Siggy - Holiday Special.exe",
+        "not": {
+          "distribution": "steam"
+        }
+      },
+      "program": "${gameDir}/Siggy - Holiday Special.exe",
+      "cwd": "${gameDir}"
+    },
+    {
+      "step": "run",
+      "when": {
+        "fileExists": "${gameDir}/SigCorp Minisode 2.exe",
+        "not": {
+          "distribution": "steam"
+        }
+      },
+      "program": "${gameDir}/SigCorp Minisode 2.exe",
+      "cwd": "${gameDir}"
+    }
+  ],
+  "packaging": {
+    "artifacts": [
+      {
+        "file": "../dist/MoonAccess.zip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+<Project>
+  <!-- Keep this PC's folder names (and the Windows user name in them) out of the built files. -->
+  <PropertyGroup>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)=/moon-access/</PathMap>
+  </PropertyGroup>
+</Project>

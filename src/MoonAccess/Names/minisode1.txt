@@ -1,0 +1,149 @@
+# Sigmund Minisode 1. Evidence: developer map names in the original (same
+# map numbers).
+map 8 Party lounge
+map 16 Washroom
+map 17 Office hallway
+map 19 Office hallway
+map 20 Neil's office
+map 22 Neil's office
+map 29 Outside the building
+map 31 Hallway to the party
+map 32 Eva's office
+map 33 Meeting room
+map 37 Party lounge
+map 38 Hallway to the meeting room
+map 36 Neil's office
+# Levels of Neil's arcade game, seen from above as square blocks.
+map 18 Neil's game, lighthouse level
+map 23 Neil's game, bedroom level
+map 24 Neil's game, dining table level
+map 25 Neil's game, lighthouse and garden level
+map 27 Neil's game, starry sky level
+map 30 Neil's game, school locker level
+map 34 Neil's game, hallway level
+
+# Office floor
+19 2 exit Dr. Neil Watts's office door
+19 3 exit Dr. Eva Rosalene's office door
+19 4 thing Dr. Robert Lin's office door
+19 6 thing Dr. Taima McMillan's office door
+19 18 thing Dr. Willis McMillan's office door
+19 20 thing Elevator button
+19 22 exit Elevator
+19 32 exit Washroom door
+19 23 thing Nameplate, Dr. Eva Rosalene
+19 24 thing Nameplate, Dr. Robert Lin
+19 25 thing Nameplate, Dr. Roxanne Winters
+19 26 thing Nameplate, Dr. Neil Watts
+19 27 thing Nameplate, Dr. Willis McMillan
+19 28 thing Nameplate, Dr. Taima McMillan
+19 29 thing Nameplate, Dr. Eddie Doyle
+19 30 thing Nameplate, Washroom
+19 31 thing Nameplate, Dr. Lisa Vazquez
+19 39 thing Dr. Eddie Doyle's office door
+19 40 thing Dr. Lisa Vazquez's office door
+19 41 thing Dr. Roxanne Winters's office door
+19 42 thing Nameplate, Dr. Logan Boswell
+19 44 thing Dr. Logan Boswell's office door
+
+# Other rooms
+8 20 exit Door to the hallway
+16 9 exit Door to the hallway
+20 2 exit Door to the hallway
+31 5,14 exit Elevator
+31 7 exit Party lounge door
+31 9 thing Elevator button
+32 1 exit Door to the hallway
+32 7 thing Dr. Rosalene's diary
+36 2 exit Door to the hallway
+37 20 exit Door to the hallway
+38 2 thing Elevator button
+38 5 exit Meeting room door
+
+# Neil's game
+18 10 exit Way onward
+18 3 thing Square where a memento is delivered
+18 7 thing Square where a memento is picked up
+18 9 thing Floor switch, moves a block
+18 1 thing Umbrella
+23 24,25,44 exit Way onward
+23 37,43 thing Heart, heals you
+23 1 thing Paper rabbit
+23 23 thing Square where a memento is delivered
+23 22 thing Square where a memento is picked up
+24 15 exit Way onward
+24 42,47 thing Heart, heals you
+# Its only way back is a corridor an olive flies down against you, with no gap for any player: the guide has a
+# shot held back there (Dangers.Hold, 2026-12-24).
+24 46 thing Heart, heals you
+24 1 thing Memento
+24 24,25,26,27,28,30,38,39,40,41 thing Olive, hurts you
+24 14 thing Square where a memento is delivered
+24 12 thing Square where a memento is picked up
+25 11 exit Way onward
+25 38,39 thing Heart, heals you
+25 1 thing Memento
+25 18,19,20,24 thing Olive, hurts you
+25 6 thing Square where a memento is delivered
+25 5 thing Square where a memento is picked up
+25 9 thing Floor switch, moves a block
+27 23,24 exit Way onward
+27 26 thing Heart, heals you
+27 1 thing Memento
+27 6 thing Square where a memento is delivered
+27 5,14 thing Square where a memento is picked up
+27 28,30,32 thing Floor switch, moves a block
+30 22,23,37 exit Way onward
+30 14,20,35 thing Heart, heals you
+30 1 thing Memento
+30 8 thing Square where a memento is delivered
+30 7,12,16,17,18,19,21 thing Square where a memento is picked up
+34 6,20 exit Way onward
+18 20 hidden
+
+# Opening scenes (SceneLog with the story test from a new game, 2026-12-21; checked against the pictures)
+cue 29 3 13 Snow falls on the courtyard of a large office building. The sign on its front reads Sigmund.
+cue 29 3 30 The glass doors open.
+cue 29 3 34 A man steps out, dark hair in a small ponytail and a long white coat, then a woman with chin-length blond hair and a blue scarf.
+cue 29 3 48 Something small and red flies in from beyond the gate and splats on the path beside them. The woman jumps back.
+cue 29 3 62 The man scowls.
+cue 29 3 66 The woman hurries back inside, and the doors close.
+cue 29 3 74 The man walks off to the right as more red things fly in and splat on the ground.
+cue 16 2 9 In a washroom, Dr. Watts stands at a sink, filling a bucket with water.
+cue 16 2 31 He lifts the full bucket.
+cue 17 2 7 He carries it along a hallway.
+cue 17 2 29 Dr. Watts comes back along the hallway, to the door of his office.
+cue 8 12 11 The party lounge. A Christmas tree stands in the corner. White-coated doctors stand talking around a long table with cakes, bottles and balloons.
+cue 22 10 8 He comes into an office with a sign reading You Rock above the cabinets.
+cue 22 10 16 He sets the bucket down by the door.
+cue 22 10 25 He opens the door.
+cue 22 10 40 He pushes a small stand over to the door.
+cue 22 10 48 He picks the bucket up again.
+cue 22 10 56 He climbs onto the stand and balances the bucket on top of the open door.
+cue 22 10 68 He climbs down and pushes the stand back.
+cue 22 10 97 He dashes out through the door.
+cue 19 1 8 In the hallway, Dr. Rosalene holds a phone. Dr. Watts comes out of his office, his hair plastered flat over his glasses.
+
+# Neil shows Eva his game (SceneLog, full Minisode 1 recording, 2026-12-21)
+cue 20 4 57 Back in his office, Dr. Watts sits at his desk computer.
+cue 20 4 65 The door opens, and Dr. Rosalene steps in.
+cue 20 4 92 She walks over to the desk.
+cue 20 4 107 Dr. Watts gets up, and Dr. Rosalene takes his seat at the computer.
+cue 20 4 115 Dr. Watts holds up a white paper rabbit.
+cue 36 4 199 Dr. Watts walks out of the office, and the door closes behind him.
+cue 36 4 230 Back in the office, Dr. Rosalene sits alone at the computer.
+cue 36 4 238 She gets up and walks over to the door.
+cue 36 4 248 The door opens, and she steps out.
+cue 27 16 4 Further right, a tiny Johnny hops from mole to mole across a pit with nine of them.
+cue 27 16 8 One after another, the nine moles vanish. Johnny goes down to a gap at the bottom of the pit.
+
+# ---- Scenes without words (SceneLog of the whole run of 2026-12-22, pictures looked at 2026-12-23)
+# Arcade game: the olives, and the four giant heads
+cue 24 23 1 In a walled room at the upper right, a small Eva stands among five olives. One after another, the olives drop onto the paths below and start circling round them.
+cue 34 6 5 Giant heads of Eva drop down around Neil, one above, one on the left, one on the right and one below, each with different coloured hair.
+cue 34 6 33 They close in on him from all four sides.
+# Meeting room
+cue 33 2 86 Dr. Watts walks down to where Dr. Rosalene sits at the edge of the room.
+cue 33 2 92 He sits down on the floor beside her.
+cue 33 2 363 Dr. Watts walks a few steps away and answers his phone.
+cue 33 2 396 Dr. Watts leaves through the door.

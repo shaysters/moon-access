@@ -1,0 +1,9 @@
+{
+  "mode": "single-mod",
+  "mod": "moon-access",
+  "title": "Moon Access Installer",
+  "registries": [
+    "github:shaysters/moon-access"
+  ],
+  "lockRegistries": true
+}

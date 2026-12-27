@@ -1,0 +1,40 @@
+# Made by original/tools/cues.py from the cue lines of the remaster. Do not edit by hand.
+oldcue 29 3/0 14 Snow falls on the courtyard of a large office building. The sign on its front reads Sigmund.
+oldcue 29 3/0 39 The glass doors open.
+oldcue 29 3/0 48 A man steps out, dark hair in a small ponytail and a long white coat, then a woman with chin-length blond hair and a blue scarf.
+oldcue 29 3/0 75 Something small and red flies in from beyond the gate and splats on the path beside them. The woman jumps back.
+oldcue 29 3/0 132 The man scowls.
+oldcue 29 3/0 137 The woman hurries back inside, and the doors close.
+oldcue 29 3/0 157 The man walks off to the right as more red things fly in and splat on the ground.
+oldcue 16 2/0 8 In a washroom, Dr. Watts stands at a sink, filling a bucket with water.
+oldcue 16 2/0 36 He lifts the full bucket.
+oldcue 17 2/0 6 He carries it along a hallway.
+oldcue 17 2/1 9 Dr. Watts comes back along the hallway, to the door of his office.
+oldcue 8 12/0 10 The party lounge. A Christmas tree stands in the corner. White-coated doctors stand talking around a long table with cakes, bottles and balloons.
+oldcue 22 10/0 7 He comes into an office with a sign reading You Rock above the cabinets.
+oldcue 22 10/0 25 He sets the bucket down by the door.
+oldcue 22 10/0 53 He opens the door.
+oldcue 22 10/0 106 He pushes a small stand over to the door.
+oldcue 22 10/0 144 He picks the bucket up again.
+oldcue 22 10/0 166 He climbs onto the stand and balances the bucket on top of the open door.
+oldcue 22 10/0 231 He climbs down and pushes the stand back.
+oldcue 22 10/0 287 He dashes out through the door.
+oldcue 19 1/0 7 In the hallway, Dr. Rosalene holds a phone. Dr. Watts comes out of his office, his hair plastered flat over his glasses.
+oldcue 20 4/2 7 Back in his office, Dr. Watts sits at his desk computer.
+oldcue 20 4/2 18 The door opens, and Dr. Rosalene steps in.
+oldcue 20 4/2 73 She walks over to the desk.
+oldcue 20 4/2 105 Dr. Watts gets up, and Dr. Rosalene takes his seat at the computer.
+oldcue 20 4/2 159 Dr. Watts holds up a white paper rabbit.
+oldcue 36 4/2 215 Dr. Watts walks out of the office, and the door closes behind him.
+oldcue 36 4/3 12 Back in the office, Dr. Rosalene sits alone at the computer.
+oldcue 36 4/3 24 She gets up and walks over to the door.
+oldcue 36 4/3 62 The door opens, and she steps out.
+oldcue 27 16/0 3 Further right, a tiny Johnny hops from mole to mole across a pit with nine of them.
+oldcue 27 16/0 51 One after another, the nine moles vanish. Johnny goes down to a gap at the bottom of the pit.
+oldcue 24 23/0 0 In a walled room at the upper right, a small Eva stands among five olives. One after another, the olives drop onto the paths below and start circling round them.
+oldcue 34 6/0 8 Giant heads of Eva drop down around Neil, one above, one on the left, one on the right and one below, each with different coloured hair.
+oldcue 34 6/0 44 They close in on him from all four sides.
+oldcue 33 2/0 172 Dr. Watts walks down to where Dr. Rosalene sits at the edge of the room.
+oldcue 33 2/0 190 He sits down on the floor beside her.
+oldcue 33 2/0 737 Dr. Watts walks a few steps away and answers his phone.
+oldcue 33 2/0 830 Dr. Watts leaves through the door.

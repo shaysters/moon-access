@@ -1,0 +1,154 @@
+# Sigmund Minisode 2. Evidence: developer map names in the original (same
+# map numbers).
+map 8 Party lounge
+map 16 Washroom
+map 19 Office hallway
+map 20 Neil's office
+map 28 Outside the building, night
+map 29 Outside the building
+map 31 Hallway to the party
+map 32 Eva's office
+map 33 Meeting room
+map 37 Party lounge
+map 38 Hallway to the meeting room
+map 39 Basement passage
+map 40 Lobby
+map 41 Basement power room
+map 47 Inside a car
+map 48 Outside the building, night
+map 59 Lobby
+map 17 Party lounge, dinner
+map 50 Party lounge, dinner
+map 51 Party lounge, dinner
+map 54 Party lounge, dinner
+map 55 Party lounge, dinner
+
+# Office floor
+19 2 exit Dr. Neil Watts's office door
+19 3 exit Dr. Eva Rosalene's office door
+19 4 thing Dr. Robert Lin's office door
+19 6 thing Dr. Taima McMillan's office door
+19 18 thing Dr. Willis McMillan's office door
+19 20 thing Elevator button
+19 22 exit Elevator
+19 32 exit Washroom door
+19 23 thing Nameplate, Dr. Eva Rosalene
+19 24 thing Nameplate, Dr. Robert Lin
+19 25 thing Nameplate, Dr. Roxanne Winters
+19 26 thing Nameplate, Dr. Neil Watts
+19 27 thing Nameplate, Dr. Willis McMillan
+19 28 thing Nameplate, Dr. Taima McMillan
+19 29 thing Nameplate, Dr. Eddie Doyle
+19 30 thing Nameplate, Washroom
+19 31 thing Nameplate, Dr. Lisa Vazquez
+19 34 thing Dr. Neil Watts's office door
+19 39 thing Dr. Eddie Doyle's office door
+19 40 thing Dr. Lisa Vazquez's office door
+19 41 thing Dr. Roxanne Winters's office door
+
+# Other rooms
+8 20 exit Door to the hallway
+16 9 exit Door to the hallway
+17 20 exit Door to the hallway
+20 2 exit Door to the hallway
+20 8 thing Cabinet
+31 5,14 exit Elevator
+31 7 exit Party lounge door
+31 9 thing Elevator button
+32 1 exit Door to the hallway
+32 7 thing Dr. Rosalene's diary
+32 11 thing Briefcase
+33 1 thing Memory machine
+33 2 exit Door to the hallway
+37 20 exit Door to the hallway
+38 1,11 exit Elevator
+38 2 thing Elevator button
+38 5 exit Meeting room door
+39 23 exit Way to the lobby
+# The platform is switched on by stepping on the squares round it (events 3-14), so it is always listed.
+39 15 exit Lift platform, goes down
+39 16 exit! Lift platform, goes down
+40 1 exit Elevator
+40 5 thing Elevator button
+40 9 exit Way to the basement passage
+40 19 exit Building exit
+40 28 exit Passage on the right side
+41 31 thing Power controls
+41 6,7 exit Lift platform, goes up
+# Arriving by lift leaves you standing on the platform, and it stays off until you have stepped off it
+# (event 5 sets "can activate f-1 elevator" once you are left of column 15, right of 18 or off rows 9-12).
+# While the platform's events have no page, this square, left of the platform, is listed.
+spot 41 6/-1 14,10 Step off the lift platform, then back on
+50 20 exit Door to the hallway
+51 20 exit Door to the hallway
+54 20 exit Door to the hallway
+55 20 exit Door to the hallway
+51 5 person Jamie Jones, sitting
+51 6 person Traci Jones, sitting
+51 8 person Dr. Rosalene, sitting
+51 15 person Tommy, sitting
+51 37 person Dr. Roxanne Winters, sitting
+51 38 thing Toy platypus, on a chair
+54 37 person Dr. Roxanne Winters, sitting
+55 7 person Lily
+55 8 person Dr. Rosalene
+55 15 person Tommy
+55 37 person Dr. Roxanne Winters
+55 38 thing Toy platypus, on a box
+
+# ---- Story scenes without words (map pictures and event graphics, 2026-12-21)
+scene 49 A small study with bookshelves, a coat stand and a lamp. Dr. Rosalene sits in an armchair next to Dr. Watts's machine.
+scene 53 A lounge decorated for Christmas: a tree hung with ornaments, wrapped gifts, a long table and a couch. Family and friends stand around the room.
+
+# Ending credits scenes (SceneLog, -scenes=53+54+55, 2026-12-21)
+cue 53 12 21 Dr. Watts walks in from the hall below.
+cue 53 12 26 Everyone turns to look at him.
+cue 54 12 10 Later, the long table is covered in plates of food. The guests stand around it, and Dr. Watts and the children wander across the room.
+cue 55 12 11 Later still, the guests gather in the lower part of the room, near the gifts.
+
+# ---- Scenes without words (SceneLog of the whole run of 2026-12-22, pictures looked at 2026-12-23)
+# Opening: the office building
+cue 29 12 18 Snow falls on the Sigmund building, a large office block. Red splats mark its walls.
+cue 29 12 23 The view rises to an upstairs window. Behind the glass stand a man and a woman in white coats.
+cue 29 12 33 A tomato flies up and splats on the window, right in front of the man.
+cue 29 12 48 A wiper sweeps across the glass.
+cue 29 12 60 Three more tomatoes hit the window.
+# Meeting room
+cue 33 18 275 Dr. Taima and Dr. Willis McMillan walk out, and the door closes behind them.
+cue 33 2 9 Dr. Rosalene leaves, and the door closes behind her.
+cue 33 2 13 Dr. Watts stands up and walks over to the sofa, where a phone is lying.
+cue 33 2 19 He makes a call.
+# Neil's office, evening
+cue 19 1 93 Dr. Watts walks down the hallway to his office.
+cue 20 4 29 Dr. Watts comes into his office.
+cue 20 4 31 He shuts the door, then walks over to his desk and looks around.
+cue 20 4 45 He pushes a small cabinet aside. In the gap behind it stands a large black case.
+cue 20 4 53 He opens the case.
+cue 20 4 58 He lifts a helmet out of it and looks down at it.
+# On the road
+cue 28 12 13 Outside, the Sigmund building stands in the falling snow. One window is lit.
+cue 28 12 20 On the road in front, a black car drives up and stops.
+cue 28 12 129 In front of the stopped car, a woman stands in the road with her back to the view. She has long black hair and a white coat, just like Dr. Rosalene. She turns towards the car.
+cue 28 12 140 The picture flickers. For a moment, the woman's face has no eyes.
+cue 28 12 153 The picture flickers again, and the road is empty.
+cue 28 12 214 The car drives off to the left.
+# Neil's office again
+cue 20 4 94 In Dr. Watts's office, a see-through screen hovers in the air behind the desk, and the helmet lies on the desk.
+cue 20 4 106 Dr. Watts walks around the desk and sits down.
+cue 20 4 141 He puts on the helmet. The outline of a person appears on the screen.
+cue 20 4 166 The room grows brighter, then the light flickers.
+cue 20 4 184 The lights go out. Only a dim glow is left in the room.
+cue 20 2 45 Dr. Watts turns back into the room, and the picture goes black.
+cue 20 2 64 The screen and the helmet are gone. Dr. Watts pushes the small cabinet back in front of the black case.
+cue 20 2 68 He goes out and shuts the door.
+# Basement
+cue 41 31 84 Dr. Watts looks around, walks over to the left and picks up a broom.
+# Party
+cue 31 20 70 Dr. Winters and Lily walk off through the doorway on the right. Dr. Watts takes a few steps after them and stops.
+cue 31 20 78 He turns round and walks into the elevator.
+cue 31 20 81 The elevator doors close.
+cue 50 12 25 In the party lounge, Dr. Rosalene sits on a chair with a green cloth in her hands. She puts it away and looks around.
+# Outside in the snow
+cue 48 12 158 Dr. Rosalene goes inside, and the glass doors close.
+cue 48 12 166 Dr. Watts takes a step to the right and stands still on the snowy path.
+cue 48 12 174 The glass doors open again.

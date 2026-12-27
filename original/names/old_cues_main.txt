@@ -1,0 +1,193 @@
+# Made by original/tools/cues.py from the cue lines of the remaster. Do not edit by hand.
+oldcue 22 3/1 141 <C> tells you your place on the time line, too.
+oldcue 8 1/0 28 Night on a cliff by the sea. A tall lighthouse stands above flowers and a wooden bench.
+oldcue 8 1/0 64 On the bench, an old man and an old woman appear, their backs to us. They fade away.
+oldcue 8 1/0 151 Beside the cliff path stands a large stone house with a blue roof.
+oldcue 1 3/1 21 Inside the house, a girl plays the piano. A boy stands behind her.
+oldcue 1 3/1 41 The house shakes. The girl stops playing, and both children look round.
+oldcue 38 23/0 9 A roadside at night. A dark car has gone through the guard rail and hit a bare tree. Its front is smoking.
+oldcue 38 23/0 35 Dr. Rosalene and Dr. Watts get out, both in white coats.
+oldcue 38 23/0 87 Dr. Rosalene turns away, toward the road. A squirrel lies there.
+oldcue 38 23/0 105 Dr. Watts looks that way too.
+oldcue 38 23/0 132 She turns back to him.
+oldcue 38 23/0 153 Dr. Watts turns away.
+oldcue 38 23/0 162 He turns back.
+oldcue 38 23/0 178 Dr. Rosalene walks around the tree to face him.
+oldcue 1 20/1 17 Dr. Watts and Dr. Rosalene go up the stairs, out of sight.
+oldcue 1 20/1 65 Two children dash out to the piano: a boy in a teal shirt and a girl in a yellow dress.
+oldcue 1 20/1 107 The boy reaches the piano bench first. The girl tumbles onto it beside him.
+oldcue 1 20/1 138 The two children sit side by side at the piano and play.
+oldcue 2 4/3 5 Upstairs, in a bedroom, an old man with white hair lies in bed, a drip stand beside him. A doctor in a white coat stands at his side, and a woman with brown hair stands at the foot of the bed.
+oldcue 2 4/3 17 Dr. Rosalene and Dr. Watts come up the stairs into the hallway, Dr. Watts carrying the equipment.
+oldcue 2 23/0 14 The doctors' machine now stands in the middle of the bedroom, a glowing blue part on top. Dr. Watts sits at it, his back to us. Dr. Rosalene stands by the wall to the left, beside a lamp.
+oldcue 2 23/0 38 Dr. Rosalene reaches toward the wall.
+oldcue 2 23/0 49 The lights dim. Lily and the doctor look around the room.
+oldcue 2 23/0 71 The lights come back.
+oldcue 2 23/0 146 The machine starts up. Its top opens out into a wide, see-through blue screen.
+oldcue 1 13/1 36 The screen fades out and back in. The children have got up from the piano bench.
+oldcue 12 3/1 17 A memory of the house, all in faded sepia. Hundreds of white paper rabbits cover the floors. The old man sits at the piano with his back to us, a toy platypus on top of it.
+oldcue 12 3/1 124 Dr. Watts and Dr. Rosalene fade in below the piano, faint and see-through. A white flash passes over Dr. Rosalene.
+oldcue 12 3/1 153 A white flash passes over Dr. Watts.
+oldcue 12 3/1 266 The screen gives a small jolt.
+oldcue 42 1/1 17 Rain falls on the lighthouse cliff. Below the lighthouse door, the old man stands under a blue umbrella beside a gravestone.
+oldcue 42 1/1 40 Dr. Rosalene and Dr. Watts fade in on the path below, faint and see-through.
+oldcue 36 4/0 16 A bedroom, its floor scattered with white paper rabbits. An old woman with grey hair lies in bed. An old man with grey hair and a brown waistcoat stands beside her.
+oldcue 36 4/0 38 Dr. Rosalene and Dr. Watts fade in near the door, faint and see-through.
+oldcue 36 4/0 95 The old woman closes her eyes.
+oldcue 49 1/2 25 Night. The lighthouse stands on its cliff under a full moon, the sea beyond.
+oldcue 49 20/0 15 Further down the cliff, the wooden frame of a large house stands half built. The old man stands in front of it.
+oldcue 49 7/0 5 A green pickup truck pulls up below.
+oldcue 49 7/0 30 A woman gets out and walks up to the old man, her whole figure blurred by flickering coloured dots.
+oldcue 52 6/0 18 A dim restaurant with round wooden tables and a bar along the right. At the back table sit Johnny and River, both old, and across from them a grey-haired man in a dark suit and a woman blurred by flickering coloured dots.
+oldcue 52 6/0 38 Dr. Rosalene and Dr. Watts fade in at an empty table, faint and see-through.
+oldcue 50 1/1 18 Sunset over the sea. On the cliff path below the lighthouse stand Johnny and River, middle-aged now, her red hair cut to the shoulders.
+oldcue 50 1/1 25 They walk up the path to the lighthouse door and go inside.
+oldcue 50 1/1 56 The view climbs the lighthouse to its top.
+oldcue 50 1/1 80 Dr. Rosalene and Dr. Watts fade in on top of the lighthouse, faint and see-through.
+oldcue 8 3/0 4 The view rises until the whole lighthouse is in sight, above the dark sea and under a starry sky.
+oldcue 8 3/1 4 The view rises until the whole lighthouse is in sight, above the dark sea and under a starry sky.
+oldcue 8 14/0 0 A small bird takes off and flies up the path.
+oldcue 8 21/0 0 A small bird takes off and flies down the path.
+oldcue 8 40/0 0 A small bird takes off and flies away.
+oldcue 8 41/0 0 A small bird takes off and flies away.
+oldcue 29 42/0 0 Two vehicles drive past, one in each direction.
+oldcue 29 43/0 0 Two vehicles drive past, one in each direction.
+oldcue 29 44/0 0 Two vehicles drive past, one in each direction.
+oldcue 29 45/0 0 Two vehicles drive past, one in each direction.
+oldcue 29 46/0 0 Two vehicles drive past, one in each direction.
+oldcue 29 47/0 0 Two vehicles drive past, one in each direction.
+oldcue 76 20/2 204 By the house, the woman blurred by flickering dots gets into a brown car.
+oldcue 76 20/2 232 Dr. Rosalene and Dr. Watts run along the road.
+oldcue 76 20/2 288 Across the road, a boy in brown overalls kicks a soccer ball around. It rolls up the road towards the house, and he runs after it.
+oldcue 76 20/2 341 At the house, the car starts.
+oldcue 76 20/2 358 The boy follows his ball onto the driveway, right behind the car.
+oldcue 76 20/2 378 The car rolls backwards.
+oldcue 76 20/2 388 Everything goes black.
+oldcue 76 20/2 398 The driveway appears again, standing still, with the boy and his ball close behind the car. The picture fades in and out.
+oldcue 76 20/2 528 Black again.
+oldcue 75 12/0 9 In the darkness, Dr. Rosalene and Dr. Watts walk up the road, faint and see-through.
+oldcue 75 12/0 39 The view moves up to the brown car. A boy lies on the ground behind it.
+oldcue 75 12/0 53 The woman gets out of the car.
+oldcue 75 12/0 68 She runs around it to the boy.
+oldcue 75 12/0 87 She drops to her knees beside him.
+oldcue 75 12/0 143 Another boy, who looks just the same, runs up to them.
+oldcue 76 2/3 9 The street and the house appear around them again.
+oldcue 76 2/3 14 People without faces hurry over.
+oldcue 36 4/0 510 The old man plays the piano.
+oldcue 48 1/0 168 John gets up and opens the lighthouse door. River follows him inside.
+oldcue 48 1/0 219 The view climbs the lighthouse to its top.
+oldcue 48 1/0 237 A warm light comes on behind the glass at the top.
+oldcue 48 1/0 258 Two shadows dance slowly together behind the lit glass.
+oldcue 48 1/0 337 The shadows jump apart.
+oldcue 55 2/0 11 A children's bedroom, with a long toy train standing on the floor. One boy sits on the top bunk by the window. Another boy who looks just like him sits at a desk. Dr. Rosalene and Dr. Watts appear at the front of the room, faint and see-through.
+oldcue 22 3/1 23 The same bedroom as a memory, all in faded yellow. The bed is empty, the machine is gone, and the picture frames in the hallway are blank.
+oldcue 22 3/1 35 Dr. Rosalene and Dr. Watts fade in at the foot of the bed, faint and see-through.
+oldcue 42 13/2 81 Dr. Rosalene appears by the lighthouse door, then walks over to the old man.
+oldcue 42 13/2 170 Dr. Rosalene fades away.
+oldcue 42 13/2 200 The view climbs the lighthouse, up to the dark rain clouds.
+oldcue 49 7/0 394 The old man walks away, past the side of the half-built house.
+oldcue 47 7/0 164 Johnny hops down beside River.
+oldcue 47 7/0 190 Johnny throws the hacky sack high into the air, out over the cliff.
+oldcue 13 1/1 14 The lighthouse cliff at sunset. The bride and groom stand near the door, the guests in a row further down.
+oldcue 13 1/1 26 Dr. Watts and Dr. Rosalene fade in behind the guests, faint and see-through.
+oldcue 29 9/1 10 A country road between white fences. Something small and white lies on the road. A truck drives past.
+oldcue 29 9/1 36 Dr. Rosalene and Dr. Watts fade in on the road, faint and see-through.
+oldcue 29 30/0 71 River gallops off to the left, out of sight.
+oldcue 29 30/0 137 River comes galloping back, smiling.
+oldcue 26 33/0 218 In the row below, Johnny gets up from his seat, his eyes drooping, and walks out through the door.
+oldcue 27 35/0 42 Outside in the hallway, Johnny stands waiting by the wall.
+oldcue 27 35/0 72 The door beside him opens and River comes out. She looks both ways, then walks toward him.
+oldcue 27 35/0 300 River and Johnny go in through the open door.
+oldcue 35 5/0 25 A school hallway. Johnny and a blond boy stand talking. Around the corner, River sits on the stairs with a book, a toy platypus beside her.
+oldcue 35 5/0 36 Dr. Watts and Dr. Rosalene fade in, faint and see-through.
+oldcue 58 2/0 25 A small home. A woman stands at the kitchen counter. In the bedroom next to it, Johnny stands alone, a soccer ball on the floor.
+oldcue 58 2/0 35 Dr. Rosalene and Dr. Watts fade in by the kitchen, faint and see-through.
+oldcue 58 2/0 94 Johnny leaves his room and walks up to the woman.
+oldcue 58 2/0 192 Johnny walks out through the front door.
+oldcue 41 2/1 9 Everything is white. There is nothing here at all.
+oldcue 41 2/1 20 Dr. Rosalene and Dr. Watts fade in, in the middle of the white.
+oldcue 41 2/1 151 The view moves to the right. The white breaks off at a ragged edge. Beyond it, in dark space full of stars, floats a house with a fenced garden and swings.
+oldcue 41 2/1 179 The two doctors walk to the edge of the white.
+oldcue 41 6/1 12 Dr. Watts and Dr. Rosalene fade away.
+oldcue 41 6/1 46 The view crosses the dark gap to the floating house, and moves over its garden.
+oldcue 2 4/9 19 Back in the bedroom. The two doctors sit still, helmets covering their heads.
+oldcue 2 4/9 25 Lily steps closer to look at them.
+oldcue 2 4/9 57 Lily goes back to the foot of the bed.
+oldcue 23 12/1 16 The view follows the cliff path up from the house. The old man stands at the top of a small bridge, facing the two doctors.
+oldcue 23 12/1 273 Dr. Watts fades away.
+oldcue 23 12/1 295 The old man glows white, then he is gone too.
+oldcue 110 25/1 13 Dr. Watts appears beside Dr. Rosalene, on a stone platform of his own.
+oldcue 112 57/0 19 Dr. Watts is only a floating head now, with no body.
+oldcue 124 1/0 20 By the half-built house, the old man leans against the wall. A pale woman in a wide hat stands beside him.
+oldcue 8 1/6 17 Night on the cliff, a full moon over the lighthouse and the sea. The view moves to the bench. Dr. Rosalene sits there alone, her back to us.
+oldcue 37 16/0 241 Dr. Watts walks away over the bridge.
+oldcue 37 16/0 256 Dr. Rosalene waits a moment, then follows him.
+oldcue 37 16/0 360 Dr. Watts leaps off the ledge and runs on down the cliff, leaping again.
+oldcue 37 16/0 402 Dr. Rosalene walks away over the bridge.
+oldcue 2 4/11 44 Back in the bedroom, with daylight in the windows. Dr. Rosalene stands with the other doctor at the bed. Dr. Watts comes in from the hallway.
+oldcue 2 4/11 249 The two doctors sit down and pull the helmets over their heads.
+oldcue 73 14/0 110 Two small birds fly from a bare tree to a big green one.
+oldcue 73 14/0 188 The boy follows them up the hill, to a fallen log at the very top. Dr. Rosalene and Dr. Watts come after him, faint and see-through.
+oldcue 73 14/0 294 The boy hops onto the log and looks out at the stars.
+oldcue 73 14/0 547 Down on the path, a girl with red hair appears.
+oldcue 73 14/0 562 She walks up the hill.
+oldcue 73 14/0 576 The boy hops down from the log.
+oldcue 77 1/0 22 The two children sit side by side on the log at the top of the hill. The sky beside them is thick with stars.
+oldcue 77 1/2 429 Johnny runs off down the hill.
+oldcue 77 1/2 458 The girl hops back onto the log, the toy platypus in her arms, and sits there alone.
+oldcue 73 1/1 11 Dr. Watts and Dr. Rosalene stand on the slope just below the girl, faint and see-through.
+oldcue 73 1/1 153 Dr. Rosalene fades away.
+oldcue 34 26/3 30 The school cafeteria. Dr. Watts fades in, faint and see-through.
+oldcue 80 20/1 276 A teenage boy with brown hair comes down the stairs.
+oldcue 80 20/1 387 The three boys walk off down the hallway.
+oldcue 80 20/1 416 Dr. Rosalene comes down the stairs, faint and see-through, and stops beside Dr. Watts.
+oldcue 84 35/0 11 The cinema hallway. Johnny waits by the wall, and River comes out of the door beside him.
+oldcue 84 35/0 73 Johnny smiles at her. Then both of them fade away.
+oldcue 84 35/0 125 Three boys come hurrying to the cinema door: Johnny, Joey and Nicolas.
+oldcue 85 33/0 9 In the dark cinema, the three boys sit side by side.
+oldcue 133 13/0 12 The school gym. Johnny and Nicolas do push-ups side by side on a mat. Joey stands watching.
+oldcue 134 1/0 12 The carnival by the pond. The view moves down to the road, where a green car drives past.
+oldcue 136 2/0 12 The boys' bedroom, a NASA poster on the wall. Joey sits on the top bunk. Johnny sits at a low table on the floor.
+oldcue 139 1/0 38 Rain. Johnny comes back with an umbrella, and another letter.
+oldcue 139 1/0 64 The sky clears. He comes with one more letter.
+oldcue 139 1/0 84 As he walks, he turns into a young man.
+oldcue 88 15/0 12 A bookstore. River stands between two tall shelves with a book, Johnny beside her.
+oldcue 93 27/0 13 The same store. River is not there. Joey, in a dark suit, sits at a table with books, and a long line of people waits in front of him. Johnny and Nicolas stand at the counter behind him.
+oldcue 90 7/0 13 Sunset at the lighthouse, the trees brown with autumn. Johnny and River stand at the door.
+oldcue 90 7/0 42 Both of them fade away.
+oldcue 86 3/0 25 The parked cars fade away.
+oldcue 86 3/0 166 A green car drives past.
+oldcue 140 1/0 185 The view climbs the building, up to the round NASA sign.
+oldcue 142 34/1 18 In the lobby, a faceless man leads Johnny up a white hallway.
+oldcue 149 16/0 4 A lounge at NASA. Johnny plays a white piano on a raised platform. Faceless people stand listening.
+oldcue 149 16/0 16 The door slides open. A young woman with red hair comes in with a book in her arms. She stops behind the listeners.
+oldcue 143 21/1 10 A room with a huge dark screen. Johnny walks up to the console below it, a pale figure on either side.
+oldcue 144 1/1 6 The centrifuge: two cabins at the ends of a long metal arm. Johnny stands watching one of them.
+oldcue 144 1/1 13 Its door slides open a little. Inside sits River, all in white.
+oldcue 151 4/0 11 The old man's bedroom. Lily and the other doctor stand by the bed, helmets on their heads. Dr. Watts is the only one without.
+oldcue 151 4/0 42 Dr. Watts walks to the foot of the bed and sits down.
+oldcue 151 4/0 82 He pulls the helmet over his head.
+oldcue 149 16/1 2 The lounge again, now empty except for Johnny at the piano, with River standing beside him.
+oldcue 149 16/1 22 They fade, and in the same places appear Johnny and River some years older, her hair long now.
+oldcue 89 1/0 12 A red and gold sunset over the sea, seen past the tall towers of a bridge.
+oldcue 89 1/0 19 The view comes down to the road. Pale people stand all over the bridge, and a green car waits behind a white barrier.
+oldcue 89 1/0 38 Dr. Watts appears among them.
+oldcue 89 1/2 13 The bridge at sunset, across the water from the launch pad. Dr. Watts and Dr. Rosalene are up on top of a pillar, their backs to us. Below them on the road stand Lily, the doctor, Joey, Nicolas, Isabelle and many others.
+oldcue 89 1/2 25 The bridge shakes.
+oldcue 156 21/0 30 Mission control. The staff sit at their rows of desks. The view moves up to the big screen, which shows the shuttle.
+oldcue 89 1/3 14 Seen from the bridge, the shuttle rises from the pad into the sunset.
+oldcue 160 74/0 15 The shuttle rises through the sunset clouds, birds scattering around it.
+oldcue 89 1/4 14 The bridge again. A trail of smoke hangs over the launch pad.
+oldcue 89 1/4 39 Up on the pillar, Dr. Watts reaches out toward Dr. Rosalene.
+oldcue 135 6/0 5 The finished house, flowers all around it. Johnny and River stand in front of it with Joey, Nicolas and Isabelle, all of them older now.
+oldcue 163 1/0 15 Night on the cliff. The old man waits by the bench. River, old as well, comes up the path to him.
+oldcue 163 1/0 40 They sit down together on the bench, looking out to sea.
+oldcue 166 1/0 23 Sunset at the lighthouse. The view comes down to the cliff, where Dr. Watts stands beside the gravestone.
+oldcue 166 1/0 53 Two children come running up the path, and Dr. Rosalene behind them.
+oldcue 166 1/0 360 Dr. Watts walks back down the path.
+oldcue 40 1/2 10 A full moon over the sea at night. The view moves slowly down a tall old lighthouse, its windows boarded up, to the door at its foot, close to the edge of a cliff.
+oldcue 2 49/0 154 The two doctors sit at their machines with their helmets on, and the helmets light up yellow.
+oldcue 2 49/0 189 Everything turns black, then white.
+oldcue 148 7/0 579 Dr. Rosalene fades away, then Dr. Watts. River and John are left standing together.
+oldcue 150 4/0 7 River walks alone along a hallway at NASA, past pictures of the moon and a galaxy.
+oldcue 150 4/0 20 She stops, takes a step back and turns towards a doorway.

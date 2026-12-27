@@ -1,0 +1,719 @@
+# To the Moon. Evidence: developer map names in the 2011 original (same map
+# numbers) and each event's own text and actions (MapDump, 2026-12-20).
+# Cutscene-only, blank and unclear maps have no name on purpose.
+map 1 House, ground floor
+map 2 House, upstairs
+map 3 Study
+map 4 Washroom
+map 5 Upstairs washroom
+map 6 Basement
+map 8 Outside the house on the cliff
+map 11 Locked room in the basement
+map 13 Lighthouse
+map 15 Lighthouse, night
+map 16 Cliff path
+map 17 Cliff path
+map 18 Cliff
+map 21 House, ground floor
+map 22 House, upstairs
+map 23 Outside the house on the cliff
+map 26 Cinema
+map 27 Cinema lobby
+map 31 Cliff path
+map 34 School cafeteria
+map 35 School hallway
+map 36 Bedroom
+map 37 Cliff path, near the house
+map 38 Cliff path, crash site
+map 39 Cliff path, near the lighthouse
+map 40 Outside the lighthouse
+map 45 Lighthouse
+map 48 Lighthouse, night
+map 50 Outside the lighthouse
+map 51 Bookstore
+map 52 Restaurant
+map 53 Wedding reception
+map 54 Cliff parking area
+map 56 Kitchen
+map 64 Cinema
+map 66 Lighthouse, ground floor
+map 67 Top of the lighthouse
+map 68 Top of the lighthouse
+map 69 Lighthouse, ground floor
+map 71 Carnival, upper part
+map 78 School gym
+map 12 House, ground floor
+map 19 House, upstairs
+map 29 Horse riding grounds
+map 30 Doctor's office and waiting room
+map 32 School hallway and classrooms
+map 42 Outside the lighthouse
+map 46 Upstairs landing
+map 47 Outdoors on the cliff
+map 49 Building site of the house on the cliff
+map 55 Child's bedroom
+map 57 Living room and kitchen
+map 58 Family home
+map 59 Bedroom
+map 60 Room full of paper rabbits
+map 61 Upstairs landing
+map 65 Living room and kitchen
+map 62 Long school hallway
+map 63 Long school hallway
+map 129 Long school hallway
+map 70 Wedding reception
+map 72 Carnival, by the river
+map 73 Clearing above the carnival
+map 77 Clearing above the carnival
+map 74 School hallway and classrooms
+map 76 Street and yard of the family home
+map 41 Empty white space
+map 126 Meadow with flower paths, fenced
+map 80 School hallway and classrooms
+map 82 Carnival, whac-a-mole stall
+map 125 Carnival, whac-a-mole stall
+map 134 Carnival
+map 84 Cinema lobby
+map 85 Cinema
+map 87 Child's bedroom
+map 88 Bookstore
+map 93 Bookstore
+map 164 Bookstore
+map 89 Bridge
+map 90 Outside the lighthouse
+map 110 John's memories, laid out in a row
+map 112 John's memories, laid out in a row
+map 122 John's memories, laid out in a row
+map 111 Outside the lighthouse
+map 113 Room full of paper rabbits
+map 114 Building site of the house on the cliff
+map 124 Building site of the house on the cliff
+map 132 Building site of the house on the cliff
+map 115 Outside the house on the cliff
+map 135 Outside the house on the cliff
+map 163 Outside the house on the cliff
+map 116 Cinema lobby
+map 117 Cinema
+map 118 School hallway and classrooms
+map 119 School gym
+map 133 School gym
+map 120 Doctor's office and waiting room
+map 121 Wedding reception
+map 123 Bedroom
+map 130 School hallway and classroom
+map 136 Child's bedroom
+map 137 Cliff path, near the lighthouse
+map 147 Cliff path, near the lighthouse
+map 142 NASA, first floor
+map 143 NASA, second floor, mission control
+map 144 NASA, third floor, centrifuge
+map 145 NASA, fourth floor, shuttle viewing room
+map 146 Elevator
+map 148 NASA, lounge
+map 149 NASA, lounge
+map 150 NASA, hallway
+map 156 NASA, mission control
+map 160 NASA, mission control
+map 151 House, upstairs
+map 162 Restaurant
+map 166 Outside the lighthouse
+map 79 Carnival, lower part
+
+# House, ground floor
+1 11,20 exit Stairs up
+1 12 thing Sheet music
+1 13 person Children at the piano
+1 22 exit Study door
+1 23 exit Washroom door
+1 24 exit Stairs down to the basement
+1 30,42 exit Front door
+1 45 thing Clock
+1 52 exit Kitchen door
+1 53 thing Box
+
+# House, upstairs
+2 10 exit Stairs down
+2 15 hidden
+2 21 thing Bedroom door
+2 24 exit Washroom door
+2 36 thing Clock
+2 38,53,54,55 thing Painting
+2 40,60 thing Medical journals
+# The couch below the bed, where the helmet lies; Initiate there starts the way into John's memories.
+2 49 thing Couch with your helmet
+
+# Study
+3 1 exit Door to the hall
+3 14 thing Paint on the floor
+# The key is in Dusklight (event 25): the key's page waits for "book down: dusklight", and the
+# children say which shelf and that it is thick. A sighted player sees which book is thickest.
+3 25 thing Thick book on the shelf
+3 24,39 thing Bookshelf
+3 29 thing Small object
+
+# Washrooms
+4 3 exit Door to the hall
+5 1 exit Door to the hall
+
+# Basement
+6 2 exit Door
+6 3,4 exit Stairs up
+6 22,23 thing Bookshelf
+6 24,25 thing Chest
+6 26,28 thing Cabinet
+6 29 thing Boxes
+11 1 exit Door to the basement
+11 8,10 thing Paper rabbit
+11 9 thing Music box
+11 11 thing Toy platypus
+
+# Kitchen
+56 2 thing Candy cane
+56 11,13 thing Small table
+56 12 exit Door to the hall
+56 25 thing Paper rabbit
+
+# Outside the house
+8 2,39 exit Front door
+
+# Cliff path
+37 21 thing Branch
+38 2,6,7,8,11 thing Wrecked car
+# Two arrows up off the crash site, both "Path up" before: event 5 (OnUpdate) sends a player at the top
+# edge right of column 9 to map 37 (near the house) and left of it to map 39 (near the lighthouse).
+38 1 exit Path up, toward the house
+38 4 exit Path up, toward the lighthouse
+38 10 story Story trigger
+
+# Lighthouse
+40 13 exit Lighthouse door
+40 16 thing Gravestone
+66 2,3 exit Stairs up
+66 6 exit Door outside
+67 3 exit Stairs down
+67 5 thing Lighthouse lamp
+68 6 exit Stairs down
+68 9 thing Paper rabbit
+68 11 thing Lighthouse lamp
+69 11,12 exit Stairs up
+69 13 exit Door outside
+
+# Memories. "Memento" is the object that ends each memory; the barrier is the
+# ring of light around it until enough memory links are found.
+4 1 thing Sink
+4 2 thing Door
+
+12 1 thing Two-coloured paper rabbit
+12 16,18 exit Stairs up
+12 19 thing Clock
+12 20 thing Memento, umbrella
+12 38 thing Barrier around the memento
+
+15 13 exit Lighthouse door
+
+17 2 thing Barrier around the memento
+17 6 thing Memento, yellow paper rabbit
+
+19 10 exit Stairs down
+19 11 thing Old backpack
+19 13 thing Jar of pickled olives
+19 14 thing Book, The Emperor's New Clothes
+19 15 thing Clock
+19 16 thing Wild flowers
+19 19,23 person John, very old
+19 21 thing Bedroom door
+19 40 thing Medical journals
+
+21 11,17 exit Stairs up
+21 12 thing Sheet music
+21 18,30 exit Front door
+21 45 thing Clock
+
+22 10 exit Stairs down
+22 21 thing Bedroom door
+22 36 thing Clock
+22 40 thing Medical journals
+
+23 7 exit Front door
+23 10 thing Memento, paper rabbit
+
+26 1 exit Left cinema door
+26 2 exit Right cinema door
+27 3 exit Left cinema door
+27 9 exit Right cinema door
+
+29 13 thing Horse
+29 26 person Riding trainer
+29 31 person Dr. Watts on a horse
+29 39 person John on a horse
+29 40 person River on a horse
+29 49 thing Memento, handbag
+29 58 thing Barrier around the memento
+# Event 50 runs all the time once Eva rides: riding to column 17 or further left gives the purple link.
+spot 29 50/0 17,18 Memory link spot
+
+30 2 person River
+30 10 thing Handbag
+30 16 thing Memento, clock
+# 30 24, 25: jumps set off by pressing Action at the arrow; listed as gaps (EventInfo).
+30 26 thing Toy platypus
+30 31 thing Barrier around the memento
+
+34 1 person River
+34 2 person John, as a teenager
+34 3 person Nicolas
+34 28 thing Toy platypus
+34 45 exit Way out to the hallway
+34 48 thing Memento, backpack
+
+35 1 exit Cafeteria door
+35 57 thing Toy platypus
+35 68 exit Way to the gym
+
+36 1 person River
+36 3 person John, at the piano
+36 11 thing Memento, wild flowers
+36 15 thing Book, The Emperor's New Clothes
+36 16 exit Doorway to the landing
+36 20 thing Barrier around the memento
+
+37 24,26 thing Boulder
+39 9,17 thing Squirrel
+
+41 6 thing Memento, soccer ball
+
+42 13 exit Lighthouse door
+42 16 thing Gravestone
+42 23 thing Toy platypus
+
+44 2 thing Switch
+45 13 exit Lighthouse door
+46 1 exit Doorway to the bedroom
+46 2 exit Stairs down
+
+47 3 person River
+47 10,11,12,13 hidden
+# 20, 21, 22: jumps set off by pressing Action at the arrow; listed as gaps (EventInfo).
+47 18,28 thing Memento, old backpack
+
+48 13 exit Lighthouse door
+
+49 24 thing Memento, jar of pickled olives
+49 47 thing Barrier around the memento
+49 48 thing Music box
+away 49 48 39,26
+
+51 3 person Bookstore worker
+51 5 person Isabelle
+51 11 hidden
+51 12 person Nicolas
+51 14 thing Barrier around the memento
+51 41 thing Memento, Animorphs book
+
+52 3 person Bartender
+52 4 person John, older
+52 5 person Isabelle
+52 12 person Nicolas
+52 16,17,30 thing Memento, note
+52 31 thing Barrier around the memento
+
+53 6 person John, in a wedding suit
+53 7 person River, in a wedding dress
+53 8,28 person John's mother
+53 21 person Nicolas, in a suit
+121 21 person Nicolas, in a suit
+
+54 12 thing Memento, dead squirrel
+54 17 thing Barrier around the memento
+54 19 person River, in a wedding dress
+54 20 person John, in a wedding suit
+
+55 1 thing Glowing light
+
+56 16 thing Cabinet
+
+57 3 exit Doorway to the next room
+57 4,5 exit Stairs up
+57 12 thing Piano
+57 13 thing Boxes of paper
+
+58 16 thing Jar of pickled cucumbers
+58 18 thing Clock
+58 23 thing Memento, soccer ball
+58 24,25 thing Pile of books
+58 31 thing Barrier around the memento
+58 34,35 thing Bookshelf
+
+59 1 exit Doorway to the landing
+59 10 thing Yellow paper rabbit
+123 10 thing Yellow paper rabbit
+
+60 1 exit Doorway to the living room
+60 2 person River
+60 6 thing Memento, toy platypus
+60 10 thing Waste bin
+60 15 thing Barrier around the memento
+
+61 1 exit Doorway to the bedroom
+61 2 exit Stairs down
+
+64 1 exit Left cinema door
+64 2 exit Right cinema door
+64 15 thing Memento, toy platypus
+64 34 thing Barrier around the memento
+
+65 2 person Nicolas
+65 3,4 exit Stairs up
+65 12 thing Jar of pickled olives
+65 13 thing Pot of dough
+
+67 12 thing Memento, toy platypus
+
+70 3 thing Jar of pickled olives
+70 12 thing Old Animorphs book
+
+71 23 person Whac-a-mole man
+71 35 person Ferris wheel man
+71 61,62 person Fruit seller
+71 72 person Fortune teller
+71 40 thing Fortune teller's stall
+71 73,74 person Boy
+71 75 person Boy's mother
+71 6 exit Right bridge
+71 9,38 exit Left bridge
+72 18 exit Path back to the carnival
+72 23,31 exit Stairs up
+73 10,11 person Boy
+
+76 19 thing Dead squirrel
+76 39 person Boy lying on the road
+# Event 20 runs all the time: first it waits for you to go down to row 24 (the yard), then for you to
+# walk to column 23 or further right, and then John's mother's scene starts. Nothing stands there.
+spot 76 20/0 12,24 Story trigger
+spot 76 20/1 23,18 Story trigger
+
+78 3 exit Way to the hallway
+78 4 person Coach
+
+79 2 exit Right bridge
+79 4,5 exit Left bridge
+79 7 person Boy's mother
+79 21 exit Path right
+
+142 4,5,15,16,49,50 exit Door
+142 18 thing Patched-up backpack
+142 20 thing Book, To the Moon
+142 27,28 exit Elevator
+143 15,16 exit Elevator
+144 17,18 exit Elevator
+145 21,22 exit Elevator
+146 3,4 exit Elevator door
+
+115 7 exit Front door
+116 3,9 exit Cinema door
+117 1,2 exit Cinema door
+118 1 exit Cafeteria door
+118 57 thing Toy platypus
+118 68 exit Way to the gym
+135 7 exit Front door
+
+62 103 person John, older, with an umbrella
+62 106 thing Book, The Emperor's New Clothes
+120 10 thing Handbag
+151 10 exit Stairs down
+151 21 exit Bedroom door
+142 17 thing Elevator button
+143 12 thing Elevator button
+144 14 thing Elevator button
+145 16 thing Elevator button
+# The viewing room's glass door (events 3 and 15 at 33-34,23) opens when you step on the square just
+# below it (events 6, 7) or, inside, two squares above it (9, 10); the squares beyond those (13, 14
+# and 11, 12) close it behind you. Listing the door itself stands the player on the opening square.
+145 3,15 exit! Door to the viewing room
+145 6,7,9,10,11,12,13,14 hidden
+142 21 hidden
+8 3 thing Bench
+23 8 story Story trigger
+39 14 thing Hollow log
+137 14 thing Hollow log
+147 14 thing Hollow log
+
+51 40 person John, middle-aged
+164 3 person Bookstore worker
+164 41 thing Memento, Animorphs book
+164 5 person Isabelle
+164 12 person Nicolas
+164 11 hidden
+162 3 person Bartender
+125 23 person Whac-a-mole man
+# The boys at the fortune teller's stall have left: their squares still set "fortune convo", which only map 71 uses.
+gone 82 3/1
+gone 82 4/1
+gone 125 3/1
+gone 125 4/1
+82 23 person Whac-a-mole man
+121 8,28 person John's mother
+95 1,2 thing Memento
+13 19 person Priest
+45 19 person Priest
+32 2 story Story trigger
+34 39 story Story trigger
+36 2 hidden
+37 14 thing Bare tree
+37 16 story Story trigger
+39 15 thing Bare tree
+137 15 thing Bare tree
+147 15 thing Bare tree
+47 2 person John
+48 19 exit Way to the wedding day
+51 15 person John
+164 15 person John
+55 3 person Another boy, sitting
+55 4 person John, as a boy, sitting
+55 17 thing Memento, toy train
+62 56 person River, in bed
+62 65 person John, sitting
+62 80 person John, sitting
+62 109 exit End of the hallway, with a telephone
+63 8,83 exit End of the hallway
+63 11,12 thing Trap, sends you back
+63 14,23,30,31 hidden
+129 63,73 exit End of the hallway
+77 5 person John, as a boy, sitting
+77 6 person River, as a girl, sitting
+87 3 person Another boy, sitting
+87 4 person John, sitting
+136 3 person Another boy, sitting
+88 14 thing Memento, drinks
+115 9 story Story trigger
+133 6 person John, lying down
+133 7 person Nicolas, lying down
+165 3 person River, as a girl, sitting
+
+# ---- Story scenes without words (map pictures and event graphics, 2026-12-21)
+scene 83 Johnny and River ride horses side by side through a park with trees and flowers. A road runs along the edge.
+scene 86 A country road between white fences. Cars are parked on the grass beside it.
+scene 126 A park with trees, a pond and a wooden fence. Johnny, River and Dr. Watts are on horses.
+scene 131 A mission control room: rows of desks with computers, staff at work. The big screen on the wall shows a space shuttle.
+scene 138 Johnny and River are out in a green forest with streams, flowers and a pond.
+scene 139 A street with a blue mailbox. Johnny holds a letter.
+scene 140 A long road. Beside it the ground is only a grid of green lines, except where the big NASA building stands.
+scene 140 @3 Johnny appears in front of the NASA building.
+scene 153 In the shuttle, seen from above. Johnny and River sit side by side in the back, three crew in front of them.
+scene 154 The lighthouse on its cliff, its light on, the trees in autumn colours.
+scene 154 @18 A priest appears by the lighthouse.
+scene 154 @19 River appears in a wedding dress.
+scene 154 @20 Johnny appears in his wedding suit.
+scene 154 @26 Joey appears, grown up.
+scene 155 The space shuttle stands ready beside the launch tower.
+scene 157 In the shuttle, seen from above. Everything shakes. Johnny and River sit side by side in the back.
+scene 159 The space shuttle climbs on a column of fire. Birds fly nearby.
+scene 165 @4 Johnny appears, a boy with a bag.
+
+# Opening, from the house by the sea to the crash (written from SceneLog, 2026-12-21)
+cue 8 1 34 Night on a cliff by the sea. A tall lighthouse stands above flowers and a wooden bench.
+cue 8 1 39 On the bench, an old man and an old woman appear, their backs to us. They fade away.
+cue 8 1 50 Beside the cliff path stands a large stone house with a blue roof.
+cue 1 3 22 Inside the house, a girl plays the piano. A boy stands behind her.
+cue 1 3 39 The house shakes. The girl stops playing, and both children look round.
+cue 38 23 10 A roadside at night. A dark car has gone through the guard rail and hit a bare tree. Its front is smoking.
+cue 38 23 23 Dr. Rosalene and Dr. Watts get out, both in white coats.
+cue 38 23 43 Dr. Rosalene turns away, toward the road. A squirrel lies there.
+cue 38 23 51 Dr. Watts looks that way too.
+cue 38 23 64 She turns back to him.
+cue 38 23 74 Dr. Watts turns away.
+cue 38 23 78 He turns back.
+cue 38 23 83 Dr. Rosalene walks around the tree to face him.
+
+# Inside the house, after the doctors go upstairs (SceneLog, chapter save I.1, 2026-12-21)
+cue 1 20 16 Dr. Watts and Dr. Rosalene go up the stairs, out of sight.
+cue 1 20 35 Two children dash out to the piano: a boy in a teal shirt and a girl in a yellow dress.
+cue 1 20 38 The boy reaches the piano bench first. The girl tumbles onto it beside him.
+cue 1 20 56 The two children sit side by side at the piano and play.
+cue 2 4 28 Upstairs, in a bedroom, an old man with white hair lies in bed, a drip stand beside him. A doctor in a white coat stands at his side, and a woman with brown hair stands at the foot of the bed.
+cue 2 4 39 Dr. Rosalene and Dr. Watts come up the stairs into the hallway, Dr. Watts carrying the equipment.
+cue 2 23 13 The doctors' machine now stands in the middle of the bedroom, a glowing blue part on top. Dr. Watts sits at it, his back to us. Dr. Rosalene stands by the wall to the left, beside a lamp.
+cue 2 23 26 Dr. Rosalene reaches toward the wall.
+cue 2 23 30 The lights dim. Lily and the doctor look around the room.
+cue 2 23 41 The lights come back.
+cue 2 23 84 The machine starts up. Its top opens out into a wide, see-through blue screen.
+cue 1 13 22 The screen fades out and back in. The children have got up from the piano bench.
+
+# The first memory (SceneLog, chapter save Memento Prep #1, 2026-12-21)
+cue 12 3 30 A memory of the house, all in faded sepia. Hundreds of white paper rabbits cover the floors. The old man sits at the piano with his back to us, a toy platypus on top of it.
+cue 12 3 59 Dr. Watts and Dr. Rosalene fade in below the piano, faint and see-through. A white flash passes over Dr. Rosalene.
+cue 12 3 71 A white flash passes over Dr. Watts.
+cue 12 3 126 The screen gives a small jolt.
+cue 42 1 23 Rain falls on the lighthouse cliff. Below the lighthouse door, the old man stands under a blue umbrella beside a gravestone.
+cue 42 1 37 Dr. Rosalene and Dr. Watts fade in on the path below, faint and see-through.
+cue 36 4 15 A bedroom, its floor scattered with white paper rabbits. An old woman with grey hair lies in bed. An old man with grey hair and a brown waistcoat stands beside her.
+cue 36 4 31 Dr. Rosalene and Dr. Watts fade in near the door, faint and see-through.
+cue 36 4 44 The old woman closes her eyes.
+cue 49 1 38 Night. The lighthouse stands on its cliff under a full moon, the sea beyond.
+cue 49 20 10 Further down the cliff, the wooden frame of a large house stands half built. The old man stands in front of it.
+cue 49 7 4 A green pickup truck pulls up below.
+cue 49 7 13 A woman gets out and walks up to the old man, her whole figure blurred by flickering coloured dots.
+cue 52 6 19 A dim restaurant with round wooden tables and a bar along the right. At the back table sit Johnny and River, both old, and across from them a grey-haired man in a dark suit and a woman blurred by flickering coloured dots.
+cue 52 6 34 Dr. Rosalene and Dr. Watts fade in at an empty table, faint and see-through.
+cue 50 1 28 Sunset over the sea. On the cliff path below the lighthouse stand Johnny and River, middle-aged now, her red hair cut to the shoulders.
+cue 50 1 35 They walk up the path to the lighthouse door and go inside.
+cue 50 1 41 The view climbs the lighthouse to its top.
+cue 50 1 46 Dr. Rosalene and Dr. Watts fade in on top of the lighthouse, faint and see-through.
+# Walk-on squares that only open a door by themselves (a door opening is said when it opens), let a
+# figure turn or walk off, or move the view back. Read from their commands, 2026-12-23.
+142 6,8,9,10,11,12,13,14,45,46,47,48 hidden
+8 13 hidden
+89 15,18,26,42,43,47 hidden
+cue 8 3 3 The view rises until the whole lighthouse is in sight, above the dark sea and under a starry sky.
+cue 8 3 9 The view rises until the whole lighthouse is in sight, above the dark sea and under a starry sky.
+cue 8 14 1 A small bird takes off and flies up the path.
+cue 8 21 1 A small bird takes off and flies down the path.
+cue 8 40 1 A small bird takes off and flies away.
+cue 8 41 1 A small bird takes off and flies away.
+cue 29 42 1 Two vehicles drive past, one in each direction.
+cue 29 43 1 Two vehicles drive past, one in each direction.
+cue 29 44 1 Two vehicles drive past, one in each direction.
+cue 29 45 1 Two vehicles drive past, one in each direction.
+cue 29 46 1 Two vehicles drive past, one in each direction.
+cue 29 47 1 Two vehicles drive past, one in each direction.
+
+# ---- The car accident (SceneLog runs A-acc and X-yard, pictures looked at 2026-12-23)
+cue 76 20 105 By the house, the woman blurred by flickering dots gets into a brown car.
+cue 76 20 115 Dr. Rosalene and Dr. Watts run along the road.
+cue 76 20 121 Across the road, a boy in brown overalls kicks a soccer ball around. It rolls up the road towards the house, and he runs after it.
+cue 76 20 135 At the house, the car starts.
+cue 76 20 148 The boy follows his ball onto the driveway, right behind the car.
+cue 76 20 153 The car rolls backwards.
+cue 76 20 157 Everything goes black.
+cue 76 20 167 The driveway appears again, standing still, with the boy and his ball close behind the car. The picture fades in and out.
+cue 76 20 181 Black again.
+cue 75 12 10 In the darkness, Dr. Rosalene and Dr. Watts walk up the road, faint and see-through.
+cue 75 12 14 The view moves up to the brown car. A boy lies on the ground behind it.
+cue 75 12 17 The woman gets out of the car.
+cue 75 12 21 She runs around it to the boy.
+cue 75 12 27 She drops to her knees beside him.
+cue 75 12 56 Another boy, who looks just the same, runs up to them.
+cue 76 2 112 The street and the house appear around them again.
+cue 76 2 117 People without faces hurry over.
+
+# ---- More scenes without words (pictures looked at 2026-12-23)
+cue 36 4 241 The old man plays the piano.
+cue 48 1 89 John gets up and opens the lighthouse door. River follows him inside.
+cue 48 1 101 The view climbs the lighthouse to its top.
+cue 48 1 106 A warm light comes on behind the glass at the top.
+cue 48 1 121 Two shadows dance slowly together behind the lit glass.
+cue 48 1 129 The shadows jump apart.
+cue 55 2 12 A children's bedroom, with a long toy train standing on the floor. One boy sits on the top bunk by the window. Another boy who looks just like him sits at a desk. Dr. Rosalene and Dr. Watts appear at the front of the room, faint and see-through.
+
+# ---- Scenes that played without a word (checked against pictures of the whole story)
+cue 22 3 31 The same bedroom as a memory, all in faded yellow. The bed is empty, the machine is gone, and the picture frames in the hallway are blank.
+cue 22 3 37 Dr. Rosalene and Dr. Watts fade in at the foot of the bed, faint and see-through.
+cue 42 13 66 Dr. Rosalene appears by the lighthouse door, then walks over to the old man.
+cue 42 13 114 Dr. Rosalene fades away.
+cue 42 13 117 The view climbs the lighthouse, up to the dark rain clouds.
+cue 49 7 200 The old man walks away, past the side of the half-built house.
+cue 47 7 74 Johnny hops down beside River.
+cue 47 7 80 Johnny throws the hacky sack high into the air, out over the cliff.
+cue 13 1 22 The lighthouse cliff at sunset. The bride and groom stand near the door, the guests in a row further down.
+cue 13 1 28 Dr. Watts and Dr. Rosalene fade in behind the guests, faint and see-through.
+cue 29 9 22 A country road between white fences. Something small and white lies on the road. A truck drives past.
+cue 29 9 42 Dr. Rosalene and Dr. Watts fade in on the road, faint and see-through.
+cue 29 30 30 River gallops off to the left, out of sight.
+cue 29 30 50 River comes galloping back, smiling.
+cue 26 33 90 In the row below, Johnny gets up from his seat, his eyes drooping, and walks out through the door.
+cue 27 35 21 Outside in the hallway, Johnny stands waiting by the wall.
+cue 27 35 31 The door beside him opens and River comes out. She looks both ways, then walks toward him.
+cue 27 35 121 River and Johnny go in through the open door.
+cue 35 5 26 A school hallway. Johnny and a blond boy stand talking. Around the corner, River sits on the stairs with a book, a toy platypus beside her.
+cue 35 5 32 Dr. Watts and Dr. Rosalene fade in, faint and see-through.
+cue 58 2 26 A small home. A woman stands at the kitchen counter. In the bedroom next to it, Johnny stands alone, a soccer ball on the floor.
+cue 58 2 32 Dr. Rosalene and Dr. Watts fade in by the kitchen, faint and see-through.
+cue 58 2 40 Johnny leaves his room and walks up to the woman.
+cue 58 2 63 Johnny walks out through the front door.
+cue 41 2 22 Everything is white. There is nothing here at all.
+cue 41 2 32 Dr. Rosalene and Dr. Watts fade in, in the middle of the white.
+cue 41 2 70 The view moves to the right. The white breaks off at a ragged edge. Beyond it, in dark space full of stars, floats a house with a fenced garden and swings.
+cue 41 2 78 The two doctors walk to the edge of the white.
+cue 41 6 12 Dr. Watts and Dr. Rosalene fade away.
+cue 41 6 21 The view crosses the dark gap to the floating house, and moves over its garden.
+cue 2 4 282 Back in the bedroom. The two doctors sit still, helmets covering their heads.
+cue 2 4 285 Lily steps closer to look at them.
+cue 2 4 301 Lily goes back to the foot of the bed.
+cue 23 12 38 The view follows the cliff path up from the house. The old man stands at the top of a small bridge, facing the two doctors.
+cue 23 12 168 Dr. Watts fades away.
+cue 23 12 171 The old man glows white, then he is gone too.
+cue 110 25 20 Dr. Watts appears beside Dr. Rosalene, on a stone platform of his own.
+cue 112 57 16 Dr. Watts is only a floating head now, with no body.
+cue 124 1 21 By the half-built house, the old man leans against the wall. A pale woman in a wide hat stands beside him.
+cue 8 1 292 Night on the cliff, a full moon over the lighthouse and the sea. The view moves to the bench. Dr. Rosalene sits there alone, her back to us.
+cue 37 16 128 Dr. Watts walks away over the bridge.
+cue 37 16 133 Dr. Rosalene waits a moment, then follows him.
+cue 37 16 178 Dr. Watts leaps off the ledge and runs on down the cliff, leaping again.
+cue 37 16 195 Dr. Rosalene walks away over the bridge.
+cue 2 4 373 Back in the bedroom, with daylight in the windows. Dr. Rosalene stands with the other doctor at the bed. Dr. Watts comes in from the hallway.
+cue 2 4 454 The two doctors sit down and pull the helmets over their heads.
+cue 73 14 30 Two small birds fly from a bare tree to a big green one.
+cue 73 14 35 The boy follows them up the hill, to a fallen log at the very top. Dr. Rosalene and Dr. Watts come after him, faint and see-through.
+cue 73 14 50 The boy hops onto the log and looks out at the stars.
+cue 73 14 155 Down on the path, a girl with red hair appears.
+cue 73 14 163 She walks up the hill.
+cue 73 14 168 The boy hops down from the log.
+cue 77 1 23 The two children sit side by side on the log at the top of the hill. The sky beside them is thick with stars.
+cue 77 1 571 Johnny runs off down the hill.
+cue 77 1 580 The girl hops back onto the log, the toy platypus in her arms, and sits there alone.
+cue 73 1 19 Dr. Watts and Dr. Rosalene stand on the slope just below the girl, faint and see-through.
+cue 73 1 96 Dr. Rosalene fades away.
+cue 34 26 93 The school cafeteria. Dr. Watts fades in, faint and see-through.
+cue 80 20 209 A teenage boy with brown hair comes down the stairs.
+cue 80 20 238 The three boys walk off down the hallway.
+cue 80 20 242 Dr. Rosalene comes down the stairs, faint and see-through, and stops beside Dr. Watts.
+cue 84 35 12 The cinema hallway. Johnny waits by the wall, and River comes out of the door beside him.
+cue 84 35 31 Johnny smiles at her. Then both of them fade away.
+cue 84 35 39 Three boys come hurrying to the cinema door: Johnny, Joey and Nicolas.
+cue 85 33 10 In the dark cinema, the three boys sit side by side.
+cue 133 13 13 The school gym. Johnny and Nicolas do push-ups side by side on a mat. Joey stands watching.
+cue 134 1 13 The carnival by the pond. The view moves down to the road, where a green car drives past.
+cue 136 2 13 The boys' bedroom, a NASA poster on the wall. Joey sits on the top bunk. Johnny sits at a low table on the floor.
+cue 139 1 22 Rain. Johnny comes back with an umbrella, and another letter.
+cue 139 1 37 The sky clears. He comes with one more letter.
+cue 139 1 42 As he walks, he turns into a young man.
+cue 88 15 13 A bookstore. River stands between two tall shelves with a book, Johnny beside her.
+cue 93 27 14 The same store. River is not there. Joey, in a dark suit, sits at a table with books, and a long line of people waits in front of him. Johnny and Nicolas stand at the counter behind him.
+cue 90 7 14 Sunset at the lighthouse, the trees brown with autumn. Johnny and River stand at the door.
+cue 90 7 24 Both of them fade away.
+cue 86 3 16 The parked cars fade away.
+cue 86 3 24 A green car drives past.
+cue 140 1 33 The view climbs the building, up to the round NASA sign.
+cue 142 34 20 In the lobby, a faceless man leads Johnny up a white hallway.
+cue 149 16 5 A lounge at NASA. Johnny plays a white piano on a raised platform. Faceless people stand listening.
+cue 149 16 14 The door slides open. A young woman with red hair comes in with a book in her arms. She stops behind the listeners.
+cue 143 21 16 A room with a huge dark screen. Johnny walks up to the console below it, a pale figure on either side.
+cue 144 1 13 The centrifuge: two cabins at the ends of a long metal arm. Johnny stands watching one of them.
+cue 144 1 16 Its door slides open a little. Inside sits River, all in white.
+cue 151 4 12 The old man's bedroom. Lily and the other doctor stand by the bed, helmets on their heads. Dr. Watts is the only one without.
+cue 151 4 31 Dr. Watts walks to the foot of the bed and sits down.
+cue 151 4 39 He pulls the helmet over his head.
+cue 149 16 62 The lounge again, now empty except for Johnny at the piano, with River standing beside him.
+cue 149 16 82 They fade, and in the same places appear Johnny and River some years older, her hair long now.
+cue 89 1 14 A red and gold sunset over the sea, seen past the tall towers of a bridge.
+cue 89 1 20 The view comes down to the road. Pale people stand all over the bridge, and a green car waits behind a white barrier.
+cue 89 1 26 Dr. Watts appears among them.
+cue 89 1 58 The bridge at sunset, across the water from the launch pad. Dr. Watts and Dr. Rosalene are up on top of a pillar, their backs to us. Below them on the road stand Lily, the doctor, Joey, Nicolas, Isabelle and many others.
+cue 89 1 65 The bridge shakes.
+cue 156 21 31 Mission control. The staff sit at their rows of desks. The view moves up to the big screen, which shows the shuttle.
+cue 89 1 109 Seen from the bridge, the shuttle rises from the pad into the sunset.
+cue 160 74 15 The shuttle rises through the sunset clouds, birds scattering around it.
+cue 89 1 137 The bridge again. A trail of smoke hangs over the launch pad.
+cue 89 1 144 Up on the pillar, Dr. Watts reaches out toward Dr. Rosalene.
+cue 135 6 6 The finished house, flowers all around it. Johnny and River stand in front of it with Joey, Nicolas and Isabelle, all of them older now.
+cue 163 1 11 Night on the cliff. The old man waits by the bench. River, old as well, comes up the path to him.
+cue 163 1 20 They sit down together on the bench, looking out to sea.
+cue 166 1 24 Sunset at the lighthouse. The view comes down to the cliff, where Dr. Watts stands beside the gravestone.
+cue 166 1 35 Two children come running up the path, and Dr. Rosalene behind them.
+cue 166 1 136 Dr. Watts walks back down the path.
+cue 40 1 48 A full moon over the sea at night. The view moves slowly down a tall old lighthouse, its windows boarded up, to the door at its foot, close to the edge of a cliff.
+cue 2 49 71 The two doctors sit at their machines with their helmets on, and the helmets light up yellow.
+cue 2 49 87 Everything turns black, then white.
+cue 148 7 267 Dr. Rosalene fades away, then Dr. Watts. River and John are left standing together.
+cue 150 4 8 River walks alone along a hallway at NASA, past pictures of the moon and a galaxy.
+cue 150 4 12 She stops, takes a step back and turns towards a doorway.
