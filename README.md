@@ -21,7 +21,7 @@ Copies from other stores should work, too, when the files are the same. Only the
 
 1. Close the games if they're running.
 2. Download **MoonAccessInstaller.exe** from the [latest release](https://github.com/shaysters/moon-access/releases/latest).
-3. Run it. It finds the Steam version by itself. For a copy from somewhere else, use the Browse button next to the game folder and choose the folder that has the game's program in it. Each such folder needs its own install.
+3. Run it. It finds the games by itself, from Steam, the itch app, Epic, GOG, the Xbox app or another store, and also if you unpacked them in your Downloads, Desktop or Documents folder or in a folder called Games. If it doesn't find your copy, use the Browse button next to the game folder and choose the folder that has the game's program in it. Each such folder needs its own install.
 4. Choose **Install**, and answer two questions:
    - **Which games do you want to play with the mod?** Both versions, only the remaster, or only the 2011 version. The Minisodes come with their version.
    - **Which keyboard do you have?** Full, or compact for keyboards without Page Up, Page Down, Home and End.

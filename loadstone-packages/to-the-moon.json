@@ -8,6 +8,10 @@
       "appId": 206440,
       "dirName": "To the Moon"
     },
+    "standalone": {
+      "searchDownloads": true,
+      "searchStores": true
+    },
     "markers": [
       "To the Moon (SerenityForge)/To the Moon.exe",
       "To the Moon/To the Moon.exe",

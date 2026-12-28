@@ -1,5 +1,9 @@
 # Changelog
 
+## Installer update, 2026-12-28
+
+- The installer now finds the game by itself from any store: Steam, the itch app, Epic, GOG, the Xbox app and others, and copies unpacked in Downloads, Desktop, Documents or a folder called Games. If you already have the installer, it offers to update itself the next time you run it. The mod itself hasn't changed.
+
 ## 0.9.1 (2026-12-27)
 
 - You now hear that a new version is out as soon as you open a game, not only on the main menu. If something cuts it off, you hear it once more at the next quiet moment.
