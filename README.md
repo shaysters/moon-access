@@ -56,8 +56,12 @@ If Steam updates or repairs the games and a 2011 game is silent afterwards, run 
 
 You walk square by square with the arrow keys and use things with Enter. A soft footstep means you moved; if something is in the way, you hear what it is.
 
-- **Find something:** Page Down and Page Up go through what is on this map, with its direction and the number of steps. End and Home choose a group: Everything, People, Exits, Things or Story triggers.
-- **Get there:** press g and walk where the guide tells you, turn by turn. Or press f, and the mod walks you there. Both only use ways the game allows, and both wait for a safe moment where enemies walk.
+- **Find something:**
+  - Page Down and Page Up: go through what is on this map, with its direction and the number of steps.
+  - End and Home: choose a group: Everything, People, Exits, Things or Story triggers.
+- **Get there:** both ways only use ways the game allows, and both wait for a safe moment where enemies walk.
+  - g: the guide tells you where to walk, turn by turn.
+  - f: the mod walks you there.
 - **Stuck in the story?** Press End until you hear "Story triggers". These are the spots that start the next scene. They're kept out of the other groups so nothing is given away by accident.
 - **Conversations** are read as they appear. During a scene, Page Down and Page Up tell you who is on the screen.
 
@@ -105,7 +109,11 @@ The 2011 games have fewer free buttons; the manual lists them.
 
 ## Settings
 
-Press m while you can walk. Up and Down choose a setting, Left and Right change it, m or Escape closes the list. The game waits meanwhile.
+Press m while you can walk to open the settings. The game waits meanwhile.
+
+- Up and Down: choose a setting.
+- Left and Right: change it.
+- m or Escape: close the list.
 
 - **Sounds:** footsteps, wall tones, danger sounds, and the volume of the mod's sounds. The sound glossary plays each sound and says what it means.
 - **Descriptions:** place names, pictures, scenes, and the signs over people's heads.
