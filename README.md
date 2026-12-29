@@ -57,8 +57,10 @@ If Steam updates or repairs the games and a 2011 game is silent afterwards, run 
 You walk square by square with the arrow keys and use things with Enter. A soft footstep means you moved; if something is in the way, you hear what it is.
 
 - **Find something:**
-  - Page Down and Page Up: go through what is on this map, with its direction and the number of steps.
-  - End and Home: choose a group: Everything, People, Exits, Things or Story triggers.
+  - Page Down: the next thing on this map, with its direction and the number of steps.
+  - Page Up: the previous thing.
+  - End: the next group: Everything, People, Exits, Things or Story triggers.
+  - Home: the previous group.
 - **Get there:** both ways only use ways the game allows, and both wait for a safe moment where enemies walk.
   - g: the guide tells you where to walk, turn by turn.
   - f: the mod walks you there.
@@ -74,8 +76,10 @@ The [player manual](https://github.com/shaysters/moon-access/blob/main/PlayerMan
 | Arrow keys | | Walk, and move in menus |
 | Enter, Space or Control | | Talk, use, go on, choose |
 | Escape or x | | The game's pause menu |
-| Page Down and Page Up | period and comma | Next and previous item on this map |
-| End and Home | right and left square bracket | Next and previous group |
+| Page Down | period | Next item on this map |
+| Page Up | comma | Previous item on this map |
+| End | right square bracket | Next group |
+| Home | left square bracket | Previous group |
 | n | | The whole way to the item, or a puzzle hint if hints are on |
 | g | | Guide me there, or stop |
 | f | | Walk me there, or stop |
@@ -96,8 +100,10 @@ A controller is optional. In the remaster, with Xbox names:
 | A | Talk, use, go on, choose |
 | B | Back |
 | Start | The game's pause menu |
-| Right stick right and left | Next and previous item |
-| Right stick down and up | Next and previous group |
+| Right stick right | Next item |
+| Right stick left | Previous item |
+| Right stick down | Next group |
+| Right stick up | Previous group |
 | X | Guide me there |
 | Right trigger | Walk me there |
 | Left trigger | The whole way, or a puzzle hint |
@@ -111,8 +117,10 @@ The 2011 games have fewer free buttons; the manual lists them.
 
 Press m while you can walk to open the settings. The game waits meanwhile.
 
-- Up and Down: choose a setting.
-- Left and Right: change it.
+- Up: previous setting.
+- Down: next setting.
+- Left: previous value.
+- Right: next value.
 - m or Escape: close the list.
 
 - **Sounds:** footsteps, wall tones, danger sounds, and the volume of the mod's sounds. The sound glossary plays each sound and says what it means.
