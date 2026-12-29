@@ -148,6 +148,8 @@ The license files are installed with the mod, in `BepInEx\plugins\MoonAccess-lic
 
 To the Moon is made by Freebird Games. The remaster is published by Serenity Forge. This mod isn't affiliated with or endorsed by them, and contains none of the games' files.
 
+The mod is under the [MIT license](https://github.com/shaysters/moon-access/blob/main/LICENSE): you may use, change and share it, as long as the copyright notice and the license stay with it. Parts made by other people, such as Prism, keep their own licenses.
+
 ## For developers
 
 How the mod works and how to build it is in [DEVELOPING.md](https://github.com/shaysters/moon-access/blob/main/DEVELOPING.md).
